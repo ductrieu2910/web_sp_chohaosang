@@ -1,0 +1,10 @@
+2022-06-24 13:44:31.912041+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: eaf4f9aa-42de-4d19-b957-b3d24580d39d	sequence:Nạp > Nạp tiền
+2022-06-24 13:44:53.029999+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 119d1566-cab9-4a65-cc94-75c42a0dfafd	sequence:Chi > Thanh toán, sequence:1 > 0, sequence:3 > 2
+2022-06-24 13:52:39.584905+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 8ede5682-0b61-4e28-e75b-ab3a05e10017	sequence:MINUS > REFUND, sequence:Điều chỉnh giảm > Hoàn tiền, sequence:1 > 0, sequence:5 > 4
+2022-06-24 13:54:30.089446+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 119d1566-cab9-4a65-cc94-75c42a0dfafd	sequence:SPEND > PAYMENT
+2022-06-24 13:54:58.335383+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 71ec9297-1aaf-4d74-edd7-dc7ceb329fa3	sequence:ADD > ADDITIONAL
+2022-06-24 13:55:18.030671+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 71ec9297-1aaf-4d74-edd7-dc7ceb329fa3	sequence:Điều chỉnh tăng > Thanh toán thêm, sequence:5 > 3
+2022-06-24 13:56:00.014905+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 8ede5682-0b61-4e28-e75b-ab3a05e10017	sequence:REFUND > HT
+2022-06-24 13:56:05.064323+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: eaf4f9aa-42de-4d19-b957-b3d24580d39d	sequence:DEPOSIT > NT
+2022-06-24 13:56:10.349523+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 119d1566-cab9-4a65-cc94-75c42a0dfafd	sequence:PAYMENT > TT
+2022-06-24 13:56:18.231872+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 71ec9297-1aaf-4d74-edd7-dc7ceb329fa3	sequence:ADDITIONAL > TTT

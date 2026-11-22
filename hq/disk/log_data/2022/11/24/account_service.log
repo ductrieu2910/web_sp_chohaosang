@@ -1,0 +1,15 @@
+2022-11-24 07:41:09.103829+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 9b1b636c-4dc2-4b9a-b24d-f0ba47624ee0	sequence:Giảm giá 4.5% > Giảm giá 4%, sequence:0.045 > 0.040
+2022-11-24 07:41:29.945056+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 131dda95-6e08-45af-9342-4879eeaa0b98	sequence:Giảm giá 40% > Giảm giá 1%, sequence:0.4 > 0.01
+2022-11-24 07:43:15.161324+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 6635d4d7-ce43-4878-9e76-b7ba90400418	sequence:Giảm giá 25% > Giảm giá 2.5%, sequence:0.25 > 0.025
+2022-11-24 07:46:27.624619+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 19d7c2f3-0ea5-44b4-a284-ab6314885691	sequence:Giảm giá 45% > Giảm giá 3.5%, sequence:0.45 > 0.035
+2022-11-24 09:09:30.523353+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 045c73c4-bd1e-42d2-9c07-2d702a1b4e24	sequence:Giảm giá 60% > Chiết khẩu 1%, sequence:DISCOUNT > SERVICE
+2022-11-24 09:10:42.72288+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 045c73c4-bd1e-42d2-9c07-2d702a1b4e24	sequence:0.6 > 0.01
+2022-11-24 09:11:06.609624+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 5b9e0022-4a60-4a7d-8e72-3ab1100a8ac0	sequence:Giảm giá 50% > Chiết khấu 1.5%, sequence:0.5 > 0.15
+2022-11-24 09:11:20.442691+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 5b9e0022-4a60-4a7d-8e72-3ab1100a8ac0	sequence:0.15 > 0.015
+2022-11-24 09:12:03.734397+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 2e6924f0-937f-4b5e-8603-9f4706598bd9	sequence:Giảm giá 55% > Chiết khẩu 2%, sequence:DISCOUNT > SERVICE, sequence:0.55 > 0.02
+2022-11-24 09:12:12.011537+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 5b9e0022-4a60-4a7d-8e72-3ab1100a8ac0	sequence:DISCOUNT > SERVICE
+2022-11-24 09:12:42.099371+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 72166ea3-0495-4702-8e55-bb1462882d29	sequence:Giảm giá 65% > Chiết khấu 3%, sequence:DISCOUNT > SERVICE, sequence:0.65 > 0.03
+2022-11-24 09:13:09.464134+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: ea463a43-2479-4c75-a3e7-1ba37eebc976	sequence:Giảm giá 70% > Chiếc khấu 3.5%, sequence:DISCOUNT > SERVICE, sequence:0.7 > 0.035
+2022-11-24 09:13:29.031384+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: c8eddd34-786c-4fa5-81cc-6758564f5429	sequence:Giảm giá 75% > Chiết khấu 4%, sequence:DISCOUNT > SERVICE, sequence:0.75 > 0.04
+2022-11-24 09:13:53.080013+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: d356e5fa-c625-41c6-b8b0-6c4db72d7d6c	sequence:Giảm giá 80% > Chiết khấu 5%, sequence:DISCOUNT > SERVICE, sequence:0.8 > 0.05
+2022-11-24 09:14:55.026066+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 8a6f24a3-1aff-43ab-b0c9-af7f683caecb	sequence:Giảm giá 85% > Chiết khấu 2.5%, sequence:DISCOUNT > SERVICE, sequence:0.85 > 0.025

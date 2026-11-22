@@ -1,0 +1,37 @@
+2023-10-02 08:31:56.523653+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 933e5b39-3b53-4a3c-ef40-3d836dc64be9	code:0 > 1, code: > 20
+2023-10-02 10:45:10.683227+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: bb202c1d-ce33-4d09-e055-3666dc8c1bbe	type_id:18000 > 17000
+2023-10-02 10:45:28.753923+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: e9cff8bb-63e4-4302-f3b8-2c08ad887ee4	type_id:20000 > 18000
+2023-10-02 10:45:39.1952+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: abb63f5d-6fa2-4563-b171-a83b3c21975d	type_id:18000 > 17000
+2023-10-02 10:46:11.917428+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: dfa3cc34-37ed-4ce1-c21d-781f40113513	type_id:16000 > 15000
+2023-10-02 10:46:41.918391+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 53acb239-f4f8-4824-ccd7-faaa78c26f28	type_id:13000 > 16000
+2023-10-02 10:46:56.999088+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 5e3c2627-f7d7-4420-bdd7-f9abd6e41ac3	type_id:70000 > 60000
+2023-10-02 10:47:28.923451+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 9d701706-9641-4a21-ed02-23e4af72423d	type_id:50000 > 45000
+2023-10-02 10:47:47.379759+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: a5a2fed8-a0b1-4985-d678-4d28383d93ae	type_id:17000 > 15000
+2023-10-02 10:48:54.571095+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: dd682e35-ccb7-49cb-b0cf-2dfe915ff88b	type_id:14000 > 16000
+2023-10-02 10:49:15.335032+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 1d466b94-fe89-46be-b05d-bb7137f9be6a	type_id:14000 > 16000
+2023-10-02 10:49:43.637723+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 16a36427-0acc-4f8a-b97f-e36f4e2d5836	type_id:42000 > 43000
+2023-10-02 10:49:54.483859+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 089e744c-6b25-422b-faf5-8b04594b0eae	type_id:50000 > 43000
+2023-10-02 10:50:13.073429+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 3ee2c27b-cd19-402d-e8e0-add546489b49	type_id:15000 > 16000
+2023-10-02 10:50:24.615686+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 1083946a-53ee-421f-e580-827f19d0a5f8	type_id:65000 > 60000
+2023-10-02 15:53:00.074687+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: aa96a6a2-d212-43c9-d98e-423af66186af	type_id:18000 > 14000
+2023-10-02 15:57:42.142929+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 2ea5b153-64cc-465f-d667-14191281caf7	code: > 21
+2023-10-02 16:08:08.50958+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 10c42b51-6d98-495f-99ab-bfc5edb86c47	type_id:17000 > 25000
+2023-10-02 16:09:53.131779+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 28f67c9f-8f6e-462e-f633-f50fa916e585	type_id:15000 > 25000
+2023-10-02 16:10:36.346123+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 7c1bc192-a3dd-4185-a8ca-6fbe2e9844ce	type_id:14000 > 18000
+2023-10-02 16:11:24.993764+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: c24b2813-1839-47df-f578-d7e72443f61a	type_id:24000 > 26000
+2023-10-02 16:12:43.106373+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 89cad4e7-956a-4e65-e2be-ef65cd378b37	type_id:12000 > 17000
+2023-10-02 16:13:54.214766+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 1f7deb08-ad31-4c27-962e-aaffd5c74a38	type_id:16000 > 21000
+2023-10-02 16:14:27.841901+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 783ad3f6-32d8-4fec-8b21-0ceacfdfa8aa	type_id:12000 > 15000
+2023-10-02 16:14:46.503401+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: aa8114b7-8ec2-44d9-b9ed-6160881ace90	type_id:25000 > 22000
+2023-10-02 16:32:47.522557+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4816c527-9482-4df3-8e7a-85bc797baac7	code: > Xương bay lợn Móng Cái.
+Thịt lợn Móng Cái chất lượng thịt ngon, không ngấy và giàu chất dinh dưỡng. Giống lợn móng cái khỏe mạnh được tiêm đầy đủ theo quy định thú y. Nuôi theo quy trình vietgap, không sử dụng cám tăng trọng hóa chất và kháng sinh, 1 tháng cuối thức ăn theo hướng hữu cơ. Hệ thống chuồng trại vệ sinh sạch sẽ cách ly với bên ngoài. Được cung cấp bởi cơ sở giết mổ gia cầm đảm bảo điều kiện vệ sinh thú ý và Quản lý quy trình bằng phần mềm VfSC. Đóng gói tại Vifotec, quy cách khoảng 500(+/-25)gr/túi, giá bán 40.000VNĐ/túi. Bảo quản ở nhiệt độ -18 đến -20 độ . Sử dụng tốt nhất trong vòng 6 tháng kể từ thời gian đóng gói..  
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+2023-10-02 16:38:35.099532+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4816c527-9482-4df3-8e7a-85bc797baac7	code:0 > 40000
+2023-10-02 16:43:01.090509+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4816c527-9482-4df3-8e7a-85bc797baac7	code:40000 > 41600, code:Xương bay lợn Móng Cái.
+Thịt lợn Móng Cái chất lượng thịt ngon, không ngấy và giàu chất dinh dưỡng. Giống lợn móng cái khỏe mạnh được tiêm đầy đủ theo quy định thú y. Nuôi theo quy trình vietgap, không sử dụng cám tăng trọng hóa chất và kháng sinh, 1 tháng cuối thức ăn theo hướng hữu cơ. Hệ thống chuồng trại vệ sinh sạch sẽ cách ly với bên ngoài. Được cung cấp bởi cơ sở giết mổ gia cầm đảm bảo điều kiện vệ sinh thú ý và Quản lý quy trình bằng phần mềm VfSC. Đóng gói tại Vifotec, quy cách khoảng 500(+/-25)gr/túi, giá bán 40.000VNĐ/túi. Bảo quản ở nhiệt độ -18 đến -20 độ . Sử dụng tốt nhất trong vòng 6 tháng kể từ thời gian đóng gói..  
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng -  > Xương bay lợn Móng Cái.
+Thịt lợn Móng Cái chất lượng thịt ngon, không ngấy và giàu chất dinh dưỡng. Giống lợn móng cái khỏe mạnh được tiêm đầy đủ theo quy định thú y. Nuôi theo quy trình vietgap, không sử dụng cám tăng trọng hóa chất và kháng sinh, 1 tháng cuối thức ăn theo hướng hữu cơ. Hệ thống chuồng trại vệ sinh sạch sẽ cách ly với bên ngoài. Được cung cấp bởi cơ sở giết mổ gia cầm đảm bảo điều kiện vệ sinh thú ý và Quản lý quy trình bằng phần mềm VfSC. Đóng gói tại Vifotec, quy cách khoảng 500(+/-25)gr/túi, giá bán 41.600VNĐ/túi. Bảo quản ở nhiệt độ -18 đến -20 độ . Sử dụng tốt nhất trong vòng 6 tháng kể từ thời gian đóng gói..  
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+2023-10-02 16:51:50.304884+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 42898fbb-ba34-4a88-b65a-6e8fe2f2ea9e	code:0 > 3013, code: > 22ad6ddd-13e3-4d57-afd5-52c3559fa6a9, code: > e741709c-6309-4704-a6dc-e339a8b4bf7f, code: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-10-02 16:53:47.334989+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 01b3f667-7436-4a67-a3a6-6152afb36ce1	code:0 > 4188, code: > 22ad6ddd-13e3-4d57-afd5-52c3559fa6a9, code: > e741709c-6309-4704-a6dc-e339a8b4bf7f, code: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-10-02 16:54:01.144045+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 425e6a7a-ec64-407a-9636-99198dc81b7f	code: > 24

@@ -1,0 +1,9 @@
+2022-08-09 13:21:13.075133+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 9f032f06-68d8-452b-b3da-5249c4b0028f	sequence:Phí hoa hồng bán hàng > Phí hoa hồng bán hàng cấp 3
+2022-08-09 13:29:45.30701+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 3658c828-2535-4424-9853-b572f80578c3	sequence:0.03 > 0.025
+2022-08-09 13:30:07.541415+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: c8d69a8b-a238-49f7-e896-34b400cb0ff7	sequence:0.05 > 0.035
+2022-08-09 13:31:19.994785+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 3658c828-2535-4424-9853-b572f80578c3	sequence:0.025 > 0.02
+2022-08-09 13:31:27.240074+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: c8d69a8b-a238-49f7-e896-34b400cb0ff7	sequence:0.035 > 0.03
+2022-08-09 14:01:56.660806+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 9f032f06-68d8-452b-b3da-5249c4b0028f	sequence:Phí hoa hồng bán hàng cấp 3 > Phí hoa hồng bán hàng CTV, sequence:0.01 > 0.005
+2022-08-09 14:04:22.935319+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 3658c828-2535-4424-9853-b572f80578c3	sequence:Phí hoa hồng bán hàng cấp 2 > Phí hoa hồng bán hàng Sale, sequence:0.02 > 0.01
+2022-08-09 14:04:39.249019+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: c8d69a8b-a238-49f7-e896-34b400cb0ff7	sequence:Phí hoa hồng bán hàng cấp 1 > Phí hoa hồng bán hàng QL
+2022-08-09 14:05:36.61013+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: c8d69a8b-a238-49f7-e896-34b400cb0ff7	sequence:0.03 > 0.005

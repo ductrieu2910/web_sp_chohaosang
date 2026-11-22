@@ -1,0 +1,11 @@
+2022-06-24 11:04:34.955145+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 08778aef-71cf-450c-d5f9-931806d70d8c	type:2 > 3
+2022-06-24 11:06:12.740032+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 5576e7b4-17bb-4ef8-963e-377fc42f987b	type:1 > 2
+2022-06-24 11:06:23.108977+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: ffc31a74-eaa5-4b52-aa0b-1f024913bf1b	type:2 > 3
+2022-06-24 11:06:36.588231+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 08778aef-71cf-450c-d5f9-931806d70d8c	type:3 > 4
+2022-06-24 11:08:49.667344+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: ffc31a74-eaa5-4b52-aa0b-1f024913bf1b	type:PRODUCT > PRODUCE
+2022-06-24 11:08:54.323586+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 08778aef-71cf-450c-d5f9-931806d70d8c	type:PRODUCT > PRODUCE
+2022-06-24 13:58:02.333862+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: e9d78a31-2a6f-475f-9b94-fe4afee3af62	type:PROMOTION > KM
+2022-06-24 13:58:09.237905+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 5576e7b4-17bb-4ef8-963e-377fc42f987b	type:PRODUCT > SP
+2022-06-24 13:58:14.589653+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: ffc31a74-eaa5-4b52-aa0b-1f024913bf1b	type:PRODUCE > SP
+2022-06-24 13:58:20.047251+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 08778aef-71cf-450c-d5f9-931806d70d8c	type:PRODUCE > SX
+2022-06-24 13:58:25.272017+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 1cc15f59-c7b4-45eb-cd5d-0781c8c61c55	type:TRANSPORT > GH

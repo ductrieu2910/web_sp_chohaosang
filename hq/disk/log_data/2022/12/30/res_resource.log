@@ -1,0 +1,885 @@
+2022-12-30 09:50:52.440667+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b0b139b9-e768-4236-d021-268006cb7bdc	rel_id:<output>
+<ticket font-size="8">
+	#set($sale_id = $session.getAttributes().get("sale_local__id"))
+	#set($company_id = $appSession.getUserInfo().getCompanyId())
+	#set($company_curreny_id = $appSession.getUserInfo().getCurrencyId())
+	#set($mSale = $appSession.getTool().createLine("Sale"))
+	#set($a = $mSale.loadSaleInfo($appSession, $sale_id));
+	#set($a = $mSale.loadProduct($appSession, $sale_id));
+	#set($a = $mSale.loadPayment($appSession, $sale_id));
+	#set($order_no = $mSale.getOrderNo())
+	#set($order_date = $mSale.getOrderDate())
+	#set($receipt_no = $mSale.getReceiptNo())
+	#set($receipt_date = $mSale.getReceiptDate())
+	#set($cashier_name = $mSale.getCashierName())
+	#set($company_name = "")
+	#set($company_phone = "")
+	#set($company_email = "")
+	#set($company_vat = "")
+	#set($company_address = "")
+	#set($company_slogan = "")
+	#set($sql = "SELECT d1.commercial_name, d1.phone, d1.email, d1.vat, d1.address, d1.slogan FROM res_company d1 WHERE d1.id='$company_id'")
+	#set($dt_company = $appSession.getTier().getTable($sql))
+	#if($dt_company.getRowCount()>0)
+		#set($company_name = $dt_company.getString(0, "commercial_name"))
+		#set($company_phone = $dt_company.getString(0, "phone"))
+		#set($company_email = $dt_company.getString(0, "email"))
+		#set($company_address = $dt_company.getString(0, "address"))
+		#set($company_slogan = $dt_company.getString(0, "slogan"))
+	#end
+	
+	#set($customer_name = "")
+	#set($delivery_name = "")
+	#set($delivery_tel = "")
+	#set($delivery_address = "")
+	#set($delivery_description = "")
+	#set($delivery_date = $mSale.getDeliveryDate())
+	#set($delivery_ward = "")
+	#set($delivery_dist = "")
+	#set($delivery_city = "")
+	
+	#set($sql = "SELECT d2.name AS customer_nme, d3.name AS delivery_name, d3.tel AS delivery_tel, d3.address AS delivery_address, d3.description AS delivery_description, d3.start_date, d4.name AS ward, d5.name AS dist, d6.name AS city FROM sale_local d1 LEFT OUTER JOIN customer d2 ON(d1.customer_id = d2.id) LEFT OUTER JOIN sale_shipping d3 ON(d1.id = d3.sale_id AND d3.status =0) LEFT OUTER JOIN res_address d4 ON(d3.address_id = d4.id) LEFT OUTER JOIN res_address d5 ON(d4.parent_id = d5.id) LEFT OUTER JOIN res_address d6 ON(d5.parent_id = d6.id) WHERE d1.id='$sale_id'")
+	
+	#set($dt_sale = $appSession.getTier().getTable($sql))
+	#if($dt_sale.getRowCount()>0)
+		#set($company_name = $dt_sale.getString(0, "customer_nme"))
+		#set($delivery_name = $dt_sale.getString(0, "delivery_name"))
+		#set($delivery_tel = $dt_sale.getString(0, "delivery_tel"))
+		#set($delivery_address = $dt_sale.getString(0, "delivery_address"))
+		#set($delivery_description = $dt_sale.getString(0, "delivery_description"))
+		#set($delivery_ward = $dt_sale.getString(0, "ward"))
+		#set($delivery_dist = $dt_sale.getString(0, "dist"))
+		#set($delivery_city = $dt_sale.getString(0, "city"))
+		#set($delivery_date = $dt_sale.getDate(0, "start_date"))
+		
+	#end
+	
+	
+	
+	
+
+	<line>
+		<text align="center" width="100%" font-style="bold" font-size="10">$company_name</text>
+	</line>
+	<line><text> </text></line>
+	#if($company_phone != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Điện thoại: </text>
+			<text align="left" width="70%">$company_phone</text>
+	</line>
+	#end
+	#if($company_phone != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Địa chỉ email: </text>
+			<text align="left" width="70%">$company_email</text>
+	</line>
+	#end
+	#if($company_address != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Địa chỉ: </text>
+			<text align="left" width="70%">$appSession.getTool().escape($company_address)</text>
+	</line>
+	#end
+	<line>
+		<text align="left" width="30%" font-style="bold">Số đặt hàng: </text>
+		<text align="right" width="70%">$order_no - $appSession.getFormats().getDATE().formatWith($order_date, "DD/MM/YYYY - hh:mm")</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Số hóa đơn: </text>
+		<text align="right" width="70%">$receipt_no - $appSession.getFormats().getDATE().formatWith($receipt_date, "DD/MM/YYYY - hh:mm")</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Nhân viên: </text>
+		<text align="right" width="70%">$cashier_name</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Khách hàng: </text>
+		<text align="left" width="70%">$appSession.getTool().escape($customer_name) #if($customer_name == "") $appSession.getTool().escape($delivery_name) #if($delivery_name == "")  #end #end</text>
+	</line>
+	<line>
+	   <text hr = "-"></text>
+	</line>
+	#set( $no = 1 )
+	#set( $subTotal = $mSale.getTotal())
+	#set( $itemCount = $mSale.getItemCount())
+	#set( $discount = $mSale.getDiscount())
+	#set( $service = $mSale.getService())
+	#set( $vat = $mSale.getTax())
+	#set( $total = $appSession.getTool().substract($subTotal, $discount))
+	#set( $total = $appSession.getTool().add($total, $service))
+	#set( $total = $appSession.getTool().add($total, $vat))
+	
+	#foreach ($sale_detail_item in $mSale.getProductList().Rows)
+		#set( $sale_product_id = $appSession.getTool().getRowStringValue($sale_detail_item, "id"))
+		#set( $product_name = $appSession.getTool().getRowStringValue($sale_detail_item, "name"))
+		
+		#set( $description = $appSession.getTool().getRowStringValue($sale_detail_item, "description"))
+		#set( $currency_id = $appSession.getTool().getRowStringValue($sale_detail_item, "currency_id"))
+		#set( $type_name = $appSession.getTool().getRowStringValue($sale_detail_item, "type_name"))
+		#set( $unit_price = $appSession.getTool().getRowDoubleValue($sale_detail_item, "unit_price"))
+		#set( $quantity = $appSession.getTool().getRowDoubleValue($sale_detail_item, "quantity"))
+		#set( $amount = $appSession.getTool().getRowDoubleValue($sale_detail_item, "amount"))
+		
+	
+		<line>
+			<text align="left" width="100%">$appSession.getTool().escape($product_name)</text>
+		</line>
+		<line>
+		<text align ="left" width="5%"></text>
+		<text align ="left" width="45%">$appSession.getFormats().getDOUBLE().format($quantity) x $appSession.getCurrency().format($currency_id, $unit_price)</text>
+		<text align ="right" width="50%">$appSession.getCurrency().format($currency_id, $amount)</text>
+	</line>
+	#end
+	<line>
+	 <text hr="-"></text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Tổng tiền:</text>
+		<text align="right" width="50%" font-style="bold"> $appSession.getCurrency().format($company_curreny_id, $subTotal)</text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Giảm giá:</text>
+		<text align="right" width="50%" font-style="bold"> $appSession.getCurrency().format($company_curreny_id, $discount)</text>
+	</line>
+	
+	<line>
+		<text align="left" width="50%" font-style="bold">Tổng cộng:</text>
+		<text align="right" width="50%" font-style="bold" font-size="17"> $appSession.getCurrency().format($company_curreny_id, $total)</text>
+	</line>
+	<line>
+		<text hr="-"></text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Thanh toán:</text>
+		<text align="right" width="50%" font-style="bold"></text>
+	</line>
+	#foreach ($r_payment in $mSale.getPaymentList().Rows)
+		#set( $payment_name = $appSession.getTool().getRowStringValue($r_payment, "payment_name"))
+		#set( $currency_id = $appSession.getTool().getRowStringValue($r_payment, "currency_id"))
+		#set( $currency_code = $appSession.getTool().getRowStringValue($r_payment, "currency_code"))
+		#set( $payment_amount = $appSession.getTool().getRowDoubleValue($r_payment, "amount"))
+		<line>   
+			<text align ="left" width="2%" font-style="bold"></text>	
+			<text align ="left" width="47%" font-style="bold">$payment_name - ($currency_code)</text>
+			<text align ="right" width="50%" font-style="bold" font-size="17">$appSession.getCurrency().format($currency_id, $payment_amount)</text>
+		</line>
+	#end
+	
+	#if($delivery_name != "")
+		<line>
+			<text hr="-"></text>
+		</line>
+		
+		<line><text align="left" font-style="bold">Thông tin giao hàng:</text> </line>
+		<line>
+			<text align ="left" width="30%">Ngày: </text>
+			<text align="left" width="70%">$appSession.getFormats().getDATE().formatWith($delivery_date, "DD/MM/YYYY hh:mm")</text>	
+		</line>
+		<line>
+			<text align ="left" width="30%">Người nhận: </text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_name)</text>
+		</line>
+		<line>
+			<text align ="left" width="30%">Điện thoại:</text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_tel)</text>
+		</line>
+		<line>
+			<text align ="left" width="30%">Giao đến:</text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_address),  $appSession.getTool().escape($delivery_ward), $appSession.getTool().escape($delivery_dist), $appSession.getTool().escape($delivery_city), $appSession.getTool().escape($delivery_to)</text>
+		</line>
+		#if($delivery_description != "")
+			<line>
+				<text align ="left" width="30%">Ghi chú:</text>
+				<text align ="left" width="70%">$appSession.getTool().escape($delivery_description)</text>
+			</line>
+		#end
+	#end
+	#set($sql = "SELECT d1.point, d2.name AS loyalty_name, d3.name AS category_name FROM loyalty_point d1 LEFT OUTER JOIN loyalty d2 ON(d1.loyalty_id = d2.id) LEFT OUTER JOIN loyalty_point_category d3 ON(d1.category_id = d3.id) WHERE d1.rel_id='$sale_id' ORDER BY d1.create_date ASC")
+	#set($dt_point = $appSession.getTier().getDataTable($sql))
+	#foreach ($r_point in $dt_point.Rows)
+		#set( $loyalty_name = $appSession.getTool().getRowStringValue($r_point, "loyalty_name"))
+		#set( $category_name = $appSession.getTool().getRowStringValue($r_point, "category_name"))
+		#set( $point = $appSession.getTool().getRowStringValue($r_point, "point"))
+		<line>
+		<text align ="left" width="80%">$loyalty_name - $category_name</text>
+		<text align ="right" width="20%">$point</text>
+		</line>
+	#end
+	
+	<line><text align="left" font-style="bold">Mã truy xuất:</text> </line>
+	<line><barcode align="center" type="QR_CODE" width="85" height="85">https://fosacha.vn/sale/?sale_id=$sale_id</barcode> </line>
+	
+	#if($company_slogan != "")
+	<line>
+	<text align="center" width="100%">- - - - - - - - -#- - - - - - - - -</text>
+	</line>
+	<line>
+		<text align="center" width="100%" font-style="bold" font-size="10">$appSession.getTool().escape($company_slogan)</text>
+	</line>
+	#end
+</ticket>
+</output> > <output>
+<ticket font-size="8">
+	#set($sale_id = $session.getAttributes().get("sale_local__id"))
+	#set($company_id = $appSession.getUserInfo().getCompanyId())
+	#set($company_curreny_id = $appSession.getUserInfo().getCurrencyId())
+	#set($mSale = $appSession.getTool().createLine("Sale"))
+	#set($a = $mSale.loadSaleInfo($appSession, $sale_id));
+	#set($a = $mSale.loadProduct($appSession, $sale_id));
+	#set($a = $mSale.loadPayment($appSession, $sale_id));
+	#set($order_no = $mSale.getOrderNo())
+	#set($order_date = $mSale.getOrderDate())
+	#set($receipt_no = $mSale.getReceiptNo())
+	#set($receipt_date = $mSale.getReceiptDate())
+	#set($cashier_name = $mSale.getCashierName())
+	#set($company_name = "")
+	#set($company_phone = "")
+	#set($company_email = "")
+	#set($company_vat = "")
+	#set($company_address = "")
+	#set($company_slogan = "")
+	#set($sql = "SELECT d1.commercial_name, d1.phone, d1.email, d1.vat, d1.address, d1.slogan FROM res_company d1 WHERE d1.id='$company_id'")
+	#set($dt_company = $appSession.getTier().getTable($sql))
+	#if($dt_company.getRowCount()>0)
+		#set($company_name = $dt_company.getString(0, "commercial_name"))
+		#set($company_phone = $dt_company.getString(0, "phone"))
+		#set($company_email = $dt_company.getString(0, "email"))
+		#set($company_address = $dt_company.getString(0, "address"))
+		#set($company_slogan = $dt_company.getString(0, "slogan"))
+	#end
+	
+	#set($customer_name = "")
+	#set($delivery_name = "")
+	#set($delivery_tel = "")
+	#set($delivery_address = "")
+	#set($delivery_description = "")
+	#set($delivery_date = $mSale.getDeliveryDate())
+	#set($delivery_ward = "")
+	#set($delivery_dist = "")
+	#set($delivery_city = "")
+	
+	#set($sql = "SELECT d2.name AS customer_nme, d3.name AS delivery_name, d3.tel AS delivery_tel, d3.address AS delivery_address, d3.description AS delivery_description, d3.start_date, d4.name AS ward, d5.name AS dist, d6.name AS city FROM sale_local d1 LEFT OUTER JOIN customer d2 ON(d1.customer_id = d2.id) LEFT OUTER JOIN sale_shipping d3 ON(d1.id = d3.sale_id AND d3.status =0) LEFT OUTER JOIN res_address d4 ON(d3.address_id = d4.id) LEFT OUTER JOIN res_address d5 ON(d4.parent_id = d5.id) LEFT OUTER JOIN res_address d6 ON(d5.parent_id = d6.id) WHERE d1.id='$sale_id'")
+	
+	#set($dt_sale = $appSession.getTier().getTable($sql))
+	#if($dt_sale.getRowCount()>0)
+		#set($company_name = $dt_sale.getString(0, "customer_nme"))
+		#set($delivery_name = $dt_sale.getString(0, "delivery_name"))
+		#set($delivery_tel = $dt_sale.getString(0, "delivery_tel"))
+		#set($delivery_address = $dt_sale.getString(0, "delivery_address"))
+		#set($delivery_description = $dt_sale.getString(0, "delivery_description"))
+		#set($delivery_ward = $dt_sale.getString(0, "ward"))
+		#set($delivery_dist = $dt_sale.getString(0, "dist"))
+		#set($delivery_city = $dt_sale.getString(0, "city"))
+		#set($delivery_date = $dt_sale.getDate(0, "start_date"))
+		
+	#end
+	
+	
+	
+	
+
+	<line>
+		<text align="center" width="100%" font-style="bold" font-size="10">$company_name</text>
+	</line>
+	<line><text> </text></line>
+	#if($company_phone != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Điện thoại: </text>
+			<text align="left" width="70%">$company_phone</text>
+	</line>
+	#end
+	#if($company_phone != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Địa chỉ email: </text>
+			<text align="left" width="70%">$company_email</text>
+	</line>
+	#end
+	#if($company_address != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Địa chỉ: </text>
+			<text align="left" width="70%">$appSession.getTool().escape($company_address)</text>
+	</line>
+	#end
+	<line>
+		<text align="left" width="30%" font-style="bold">Số đặt hàng: </text>
+		<text align="right" width="70%">$order_no - $appSession.getFormats().getDATE().formatWith($order_date, "DD/MM/YYYY - hh:mm")</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Số hóa đơn: </text>
+		<text align="right" width="70%">$receipt_no - $appSession.getFormats().getDATE().formatWith($receipt_date, "DD/MM/YYYY - hh:mm")</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Nhân viên: </text>
+		<text align="right" width="70%">$cashier_name</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Khách hàng: </text>
+		<text align="left" width="70%">$appSession.getTool().escape($customer_name) #if($customer_name == "") $appSession.getTool().escape($delivery_name) #if($delivery_name == "")  #end #end</text>
+	</line>
+	<line>
+	   <text hr = "-"></text>
+	</line>
+	#set( $no = 1 )
+	#set( $subTotal = $mSale.getTotal())
+	#set( $itemCount = $mSale.getItemCount())
+	#set( $discount = $mSale.getDiscount())
+	#set( $service = $mSale.getService())
+	#set( $vat = $mSale.getTax())
+	#set( $total = $appSession.getTool().substract($subTotal, $discount))
+	#set( $total = $appSession.getTool().add($total, $service))
+	#set( $total = $appSession.getTool().add($total, $vat))
+	
+	#foreach ($sale_detail_item in $mSale.getProductList().Rows)
+		#set( $sale_product_id = $appSession.getTool().getRowStringValue($sale_detail_item, "id"))
+		#set( $product_name = $appSession.getTool().getRowStringValue($sale_detail_item, "name"))
+		
+		#set( $description = $appSession.getTool().getRowStringValue($sale_detail_item, "description"))
+		#set( $currency_id = $appSession.getTool().getRowStringValue($sale_detail_item, "currency_id"))
+		#set( $type_name = $appSession.getTool().getRowStringValue($sale_detail_item, "type_name"))
+		#set( $attribute_name = $appSession.getTool().getRowStringValue($sale_detail_item, "attribute_name"))
+		#set( $unit_price = $appSession.getTool().getRowDoubleValue($sale_detail_item, "unit_price"))
+		#set( $quantity = $appSession.getTool().getRowDoubleValue($sale_detail_item, "quantity"))
+		#set( $amount = $appSession.getTool().getRowDoubleValue($sale_detail_item, "amount"))
+		
+	
+		<line>
+			<text align="left" width="100%">$appSession.getTool().escape($product_name) - $appSession.getTool().escape($attribute_name)</text>
+		</line>
+		<line>
+		<text align ="left" width="5%"></text>
+		<text align ="left" width="45%">$appSession.getFormats().getDOUBLE().format($quantity) x $appSession.getCurrency().format($currency_id, $unit_price)</text>
+		<text align ="right" width="50%">$appSession.getCurrency().format($currency_id, $amount)</text>
+	</line>
+	#end
+	<line>
+	 <text hr="-"></text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Tổng tiền:</text>
+		<text align="right" width="50%" font-style="bold"> $appSession.getCurrency().format($company_curreny_id, $subTotal)</text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Giảm giá:</text>
+		<text align="right" width="50%" font-style="bold"> $appSession.getCurrency().format($company_curreny_id, $discount)</text>
+	</line>
+	
+	<line>
+		<text align="left" width="50%" font-style="bold">Tổng cộng:</text>
+		<text align="right" width="50%" font-style="bold" font-size="17"> $appSession.getCurrency().format($company_curreny_id, $total)</text>
+	</line>
+	<line>
+		<text hr="-"></text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Thanh toán:</text>
+		<text align="right" width="50%" font-style="bold"></text>
+	</line>
+	#foreach ($r_payment in $mSale.getPaymentList().Rows)
+		#set( $payment_name = $appSession.getTool().getRowStringValue($r_payment, "payment_name"))
+		#set( $currency_id = $appSession.getTool().getRowStringValue($r_payment, "currency_id"))
+		#set( $currency_code = $appSession.getTool().getRowStringValue($r_payment, "currency_code"))
+		#set( $payment_amount = $appSession.getTool().getRowDoubleValue($r_payment, "amount"))
+		<line>   
+			<text align ="left" width="2%" font-style="bold"></text>	
+			<text align ="left" width="47%" font-style="bold">$payment_name - ($currency_code)</text>
+			<text align ="right" width="50%" font-style="bold" font-size="17">$appSession.getCurrency().format($currency_id, $payment_amount)</text>
+		</line>
+	#end
+	
+	#if($delivery_name != "")
+		<line>
+			<text hr="-"></text>
+		</line>
+		
+		<line><text align="left" font-style="bold">Thông tin giao hàng:</text> </line>
+		<line>
+			<text align ="left" width="30%">Ngày: </text>
+			<text align="left" width="70%">$appSession.getFormats().getDATE().formatWith($delivery_date, "DD/MM/YYYY hh:mm")</text>	
+		</line>
+		<line>
+			<text align ="left" width="30%">Người nhận: </text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_name)</text>
+		</line>
+		<line>
+			<text align ="left" width="30%">Điện thoại:</text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_tel)</text>
+		</line>
+		<line>
+			<text align ="left" width="30%">Giao đến:</text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_address),  $appSession.getTool().escape($delivery_ward), $appSession.getTool().escape($delivery_dist), $appSession.getTool().escape($delivery_city), $appSession.getTool().escape($delivery_to)</text>
+		</line>
+		#if($delivery_description != "")
+			<line>
+				<text align ="left" width="30%">Ghi chú:</text>
+				<text align ="left" width="70%">$appSession.getTool().escape($delivery_description)</text>
+			</line>
+		#end
+	#end
+	#set($sql = "SELECT d1.point, d2.name AS loyalty_name, d3.name AS category_name FROM loyalty_point d1 LEFT OUTER JOIN loyalty d2 ON(d1.loyalty_id = d2.id) LEFT OUTER JOIN loyalty_point_category d3 ON(d1.category_id = d3.id) WHERE d1.rel_id='$sale_id' ORDER BY d1.create_date ASC")
+	#set($dt_point = $appSession.getTier().getDataTable($sql))
+	#foreach ($r_point in $dt_point.Rows)
+		#set( $loyalty_name = $appSession.getTool().getRowStringValue($r_point, "loyalty_name"))
+		#set( $category_name = $appSession.getTool().getRowStringValue($r_point, "category_name"))
+		#set( $point = $appSession.getTool().getRowStringValue($r_point, "point"))
+		<line>
+		<text align ="left" width="80%">$loyalty_name - $category_name</text>
+		<text align ="right" width="20%">$point</text>
+		</line>
+	#end
+	
+	<line><text align="left" font-style="bold">Mã truy xuất:</text> </line>
+	<line><barcode align="center" type="QR_CODE" width="85" height="85">https://fosacha.vn/sale/?sale_id=$sale_id</barcode> </line>
+	
+	#if($company_slogan != "")
+	<line>
+	<text align="center" width="100%">- - - - - - - - -#- - - - - - - - -</text>
+	</line>
+	<line>
+		<text align="center" width="100%" font-style="bold" font-size="10">$appSession.getTool().escape($company_slogan)</text>
+	</line>
+	#end
+</ticket>
+</output>
+2022-12-30 09:57:57.841972+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b0b139b9-e768-4236-d021-268006cb7bdc	rel_id:<output>
+<ticket font-size="8">
+	#set($sale_id = $session.getAttributes().get("sale_local__id"))
+	#set($company_id = $appSession.getUserInfo().getCompanyId())
+	#set($company_curreny_id = $appSession.getUserInfo().getCurrencyId())
+	#set($mSale = $appSession.getTool().createLine("Sale"))
+	#set($a = $mSale.loadSaleInfo($appSession, $sale_id));
+	#set($a = $mSale.loadProduct($appSession, $sale_id));
+	#set($a = $mSale.loadPayment($appSession, $sale_id));
+	#set($order_no = $mSale.getOrderNo())
+	#set($order_date = $mSale.getOrderDate())
+	#set($receipt_no = $mSale.getReceiptNo())
+	#set($receipt_date = $mSale.getReceiptDate())
+	#set($cashier_name = $mSale.getCashierName())
+	#set($company_name = "")
+	#set($company_phone = "")
+	#set($company_email = "")
+	#set($company_vat = "")
+	#set($company_address = "")
+	#set($company_slogan = "")
+	#set($sql = "SELECT d1.commercial_name, d1.phone, d1.email, d1.vat, d1.address, d1.slogan FROM res_company d1 WHERE d1.id='$company_id'")
+	#set($dt_company = $appSession.getTier().getTable($sql))
+	#if($dt_company.getRowCount()>0)
+		#set($company_name = $dt_company.getString(0, "commercial_name"))
+		#set($company_phone = $dt_company.getString(0, "phone"))
+		#set($company_email = $dt_company.getString(0, "email"))
+		#set($company_address = $dt_company.getString(0, "address"))
+		#set($company_slogan = $dt_company.getString(0, "slogan"))
+	#end
+	
+	#set($customer_name = "")
+	#set($delivery_name = "")
+	#set($delivery_tel = "")
+	#set($delivery_address = "")
+	#set($delivery_description = "")
+	#set($delivery_date = $mSale.getDeliveryDate())
+	#set($delivery_ward = "")
+	#set($delivery_dist = "")
+	#set($delivery_city = "")
+	
+	#set($sql = "SELECT d2.name AS customer_nme, d3.name AS delivery_name, d3.tel AS delivery_tel, d3.address AS delivery_address, d3.description AS delivery_description, d3.start_date, d4.name AS ward, d5.name AS dist, d6.name AS city FROM sale_local d1 LEFT OUTER JOIN customer d2 ON(d1.customer_id = d2.id) LEFT OUTER JOIN sale_shipping d3 ON(d1.id = d3.sale_id AND d3.status =0) LEFT OUTER JOIN res_address d4 ON(d3.address_id = d4.id) LEFT OUTER JOIN res_address d5 ON(d4.parent_id = d5.id) LEFT OUTER JOIN res_address d6 ON(d5.parent_id = d6.id) WHERE d1.id='$sale_id'")
+	
+	#set($dt_sale = $appSession.getTier().getTable($sql))
+	#if($dt_sale.getRowCount()>0)
+		#set($company_name = $dt_sale.getString(0, "customer_nme"))
+		#set($delivery_name = $dt_sale.getString(0, "delivery_name"))
+		#set($delivery_tel = $dt_sale.getString(0, "delivery_tel"))
+		#set($delivery_address = $dt_sale.getString(0, "delivery_address"))
+		#set($delivery_description = $dt_sale.getString(0, "delivery_description"))
+		#set($delivery_ward = $dt_sale.getString(0, "ward"))
+		#set($delivery_dist = $dt_sale.getString(0, "dist"))
+		#set($delivery_city = $dt_sale.getString(0, "city"))
+		#set($delivery_date = $dt_sale.getDate(0, "start_date"))
+		
+	#end
+	
+	
+	
+	
+
+	<line>
+		<text align="center" width="100%" font-style="bold" font-size="10">$company_name</text>
+	</line>
+	<line><text> </text></line>
+	#if($company_phone != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Điện thoại: </text>
+			<text align="left" width="70%">$company_phone</text>
+	</line>
+	#end
+	#if($company_phone != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Địa chỉ email: </text>
+			<text align="left" width="70%">$company_email</text>
+	</line>
+	#end
+	#if($company_address != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Địa chỉ: </text>
+			<text align="left" width="70%">$appSession.getTool().escape($company_address)</text>
+	</line>
+	#end
+	<line>
+		<text align="left" width="30%" font-style="bold">Số đặt hàng: </text>
+		<text align="right" width="70%">$order_no - $appSession.getFormats().getDATE().formatWith($order_date, "DD/MM/YYYY - hh:mm")</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Số hóa đơn: </text>
+		<text align="right" width="70%">$receipt_no - $appSession.getFormats().getDATE().formatWith($receipt_date, "DD/MM/YYYY - hh:mm")</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Nhân viên: </text>
+		<text align="right" width="70%">$cashier_name</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Khách hàng: </text>
+		<text align="left" width="70%">$appSession.getTool().escape($customer_name) #if($customer_name == "") $appSession.getTool().escape($delivery_name) #if($delivery_name == "")  #end #end</text>
+	</line>
+	<line>
+	   <text hr = "-"></text>
+	</line>
+	#set( $no = 1 )
+	#set( $subTotal = $mSale.getTotal())
+	#set( $itemCount = $mSale.getItemCount())
+	#set( $discount = $mSale.getDiscount())
+	#set( $service = $mSale.getService())
+	#set( $vat = $mSale.getTax())
+	#set( $total = $appSession.getTool().substract($subTotal, $discount))
+	#set( $total = $appSession.getTool().add($total, $service))
+	#set( $total = $appSession.getTool().add($total, $vat))
+	
+	#foreach ($sale_detail_item in $mSale.getProductList().Rows)
+		#set( $sale_product_id = $appSession.getTool().getRowStringValue($sale_detail_item, "id"))
+		#set( $product_name = $appSession.getTool().getRowStringValue($sale_detail_item, "name"))
+		
+		#set( $description = $appSession.getTool().getRowStringValue($sale_detail_item, "description"))
+		#set( $currency_id = $appSession.getTool().getRowStringValue($sale_detail_item, "currency_id"))
+		#set( $type_name = $appSession.getTool().getRowStringValue($sale_detail_item, "type_name"))
+		#set( $attribute_name = $appSession.getTool().getRowStringValue($sale_detail_item, "attribute_name"))
+		#set( $unit_price = $appSession.getTool().getRowDoubleValue($sale_detail_item, "unit_price"))
+		#set( $quantity = $appSession.getTool().getRowDoubleValue($sale_detail_item, "quantity"))
+		#set( $amount = $appSession.getTool().getRowDoubleValue($sale_detail_item, "amount"))
+		
+	
+		<line>
+			<text align="left" width="100%">$appSession.getTool().escape($product_name) - $appSession.getTool().escape($attribute_name)</text>
+		</line>
+		<line>
+		<text align ="left" width="5%"></text>
+		<text align ="left" width="45%">$appSession.getFormats().getDOUBLE().format($quantity) x $appSession.getCurrency().format($currency_id, $unit_price)</text>
+		<text align ="right" width="50%">$appSession.getCurrency().format($currency_id, $amount)</text>
+	</line>
+	#end
+	<line>
+	 <text hr="-"></text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Tổng tiền:</text>
+		<text align="right" width="50%" font-style="bold"> $appSession.getCurrency().format($company_curreny_id, $subTotal)</text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Giảm giá:</text>
+		<text align="right" width="50%" font-style="bold"> $appSession.getCurrency().format($company_curreny_id, $discount)</text>
+	</line>
+	
+	<line>
+		<text align="left" width="50%" font-style="bold">Tổng cộng:</text>
+		<text align="right" width="50%" font-style="bold" font-size="17"> $appSession.getCurrency().format($company_curreny_id, $total)</text>
+	</line>
+	<line>
+		<text hr="-"></text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Thanh toán:</text>
+		<text align="right" width="50%" font-style="bold"></text>
+	</line>
+	#foreach ($r_payment in $mSale.getPaymentList().Rows)
+		#set( $payment_name = $appSession.getTool().getRowStringValue($r_payment, "payment_name"))
+		#set( $currency_id = $appSession.getTool().getRowStringValue($r_payment, "currency_id"))
+		#set( $currency_code = $appSession.getTool().getRowStringValue($r_payment, "currency_code"))
+		#set( $payment_amount = $appSession.getTool().getRowDoubleValue($r_payment, "amount"))
+		<line>   
+			<text align ="left" width="2%" font-style="bold"></text>	
+			<text align ="left" width="47%" font-style="bold">$payment_name - ($currency_code)</text>
+			<text align ="right" width="50%" font-style="bold" font-size="17">$appSession.getCurrency().format($currency_id, $payment_amount)</text>
+		</line>
+	#end
+	
+	#if($delivery_name != "")
+		<line>
+			<text hr="-"></text>
+		</line>
+		
+		<line><text align="left" font-style="bold">Thông tin giao hàng:</text> </line>
+		<line>
+			<text align ="left" width="30%">Ngày: </text>
+			<text align="left" width="70%">$appSession.getFormats().getDATE().formatWith($delivery_date, "DD/MM/YYYY hh:mm")</text>	
+		</line>
+		<line>
+			<text align ="left" width="30%">Người nhận: </text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_name)</text>
+		</line>
+		<line>
+			<text align ="left" width="30%">Điện thoại:</text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_tel)</text>
+		</line>
+		<line>
+			<text align ="left" width="30%">Giao đến:</text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_address),  $appSession.getTool().escape($delivery_ward), $appSession.getTool().escape($delivery_dist), $appSession.getTool().escape($delivery_city), $appSession.getTool().escape($delivery_to)</text>
+		</line>
+		#if($delivery_description != "")
+			<line>
+				<text align ="left" width="30%">Ghi chú:</text>
+				<text align ="left" width="70%">$appSession.getTool().escape($delivery_description)</text>
+			</line>
+		#end
+	#end
+	#set($sql = "SELECT d1.point, d2.name AS loyalty_name, d3.name AS category_name FROM loyalty_point d1 LEFT OUTER JOIN loyalty d2 ON(d1.loyalty_id = d2.id) LEFT OUTER JOIN loyalty_point_category d3 ON(d1.category_id = d3.id) WHERE d1.rel_id='$sale_id' ORDER BY d1.create_date ASC")
+	#set($dt_point = $appSession.getTier().getDataTable($sql))
+	#foreach ($r_point in $dt_point.Rows)
+		#set( $loyalty_name = $appSession.getTool().getRowStringValue($r_point, "loyalty_name"))
+		#set( $category_name = $appSession.getTool().getRowStringValue($r_point, "category_name"))
+		#set( $point = $appSession.getTool().getRowStringValue($r_point, "point"))
+		<line>
+		<text align ="left" width="80%">$loyalty_name - $category_name</text>
+		<text align ="right" width="20%">$point</text>
+		</line>
+	#end
+	
+	<line><text align="left" font-style="bold">Mã truy xuất:</text> </line>
+	<line><barcode align="center" type="QR_CODE" width="85" height="85">https://fosacha.vn/sale/?sale_id=$sale_id</barcode> </line>
+	
+	#if($company_slogan != "")
+	<line>
+	<text align="center" width="100%">- - - - - - - - -#- - - - - - - - -</text>
+	</line>
+	<line>
+		<text align="center" width="100%" font-style="bold" font-size="10">$appSession.getTool().escape($company_slogan)</text>
+	</line>
+	#end
+</ticket>
+</output> > <output>
+<ticket font-size="8">
+	#set($sale_id = $session.getAttributes().get("sale_local__id"))
+	#set($company_id = $appSession.getUserInfo().getCompanyId())
+	#set($company_curreny_id = $appSession.getUserInfo().getCurrencyId())
+	#set($mSale = $appSession.getTool().createLine("Sale"))
+	#set($a = $mSale.loadSaleInfo($appSession, $sale_id));
+	#set($a = $mSale.loadProduct($appSession, $sale_id));
+	#set($a = $mSale.loadPayment($appSession, $sale_id));
+	#set($order_no = $mSale.getOrderNo())
+	#set($order_date = $mSale.getOrderDate())
+	#set($receipt_no = $mSale.getReceiptNo())
+	#set($receipt_date = $mSale.getReceiptDate())
+	#set($cashier_name = $mSale.getCashierName())
+	#set($company_name = "")
+	#set($company_phone = "")
+	#set($company_email = "")
+	#set($company_vat = "")
+	#set($company_address = "")
+	#set($company_slogan = "")
+	#set($sql = "SELECT d1.commercial_name, d1.phone, d1.email, d1.vat, d1.address, d1.slogan FROM res_company d1 WHERE d1.id='$company_id'")
+	#set($dt_company = $appSession.getTier().getTable($sql))
+	#if($dt_company.getRowCount()>0)
+		#set($company_name = $dt_company.getString(0, "commercial_name"))
+		#set($company_phone = $dt_company.getString(0, "phone"))
+		#set($company_email = $dt_company.getString(0, "email"))
+		#set($company_address = $dt_company.getString(0, "address"))
+		#set($company_slogan = $dt_company.getString(0, "slogan"))
+	#end
+	
+	#set($customer_name = "")
+	#set($delivery_name = "")
+	#set($delivery_tel = "")
+	#set($delivery_address = "")
+	#set($delivery_description = "")
+	#set($delivery_date = $mSale.getDeliveryDate())
+	#set($delivery_ward = "")
+	#set($delivery_dist = "")
+	#set($delivery_city = "")
+	
+	#set($sql = "SELECT d2.name AS customer_nme, d3.name AS delivery_name, d3.tel AS delivery_tel, d3.address AS delivery_address, d3.description AS delivery_description, d3.start_date, d4.name AS ward, d5.name AS dist, d6.name AS city FROM sale_local d1 LEFT OUTER JOIN customer d2 ON(d1.customer_id = d2.id) LEFT OUTER JOIN sale_shipping d3 ON(d1.id = d3.sale_id AND d3.status =0) LEFT OUTER JOIN res_address d4 ON(d3.address_id = d4.id) LEFT OUTER JOIN res_address d5 ON(d4.parent_id = d5.id) LEFT OUTER JOIN res_address d6 ON(d5.parent_id = d6.id) WHERE d1.id='$sale_id'")
+	
+	#set($dt_sale = $appSession.getTier().getTable($sql))
+	#if($dt_sale.getRowCount()>0)
+		#set($company_name = $dt_sale.getString(0, "customer_nme"))
+		#set($delivery_name = $dt_sale.getString(0, "delivery_name"))
+		#set($delivery_tel = $dt_sale.getString(0, "delivery_tel"))
+		#set($delivery_address = $dt_sale.getString(0, "delivery_address"))
+		#set($delivery_description = $dt_sale.getString(0, "delivery_description"))
+		#set($delivery_ward = $dt_sale.getString(0, "ward"))
+		#set($delivery_dist = $dt_sale.getString(0, "dist"))
+		#set($delivery_city = $dt_sale.getString(0, "city"))
+		#set($delivery_date = $dt_sale.getDate(0, "start_date"))
+		
+	#end
+	
+	
+	
+	
+
+	<line>
+		<text align="center" width="100%" font-style="bold" font-size="10">$company_name</text>
+	</line>
+	<line><text> </text></line>
+	#if($company_phone != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Điện thoại: </text>
+			<text align="left" width="70%">$company_phone</text>
+	</line>
+	#end
+	#if($company_phone != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Địa chỉ email: </text>
+			<text align="left" width="70%">$company_email</text>
+	</line>
+	#end
+	#if($company_address != "")
+	<line>
+			<text align="left" width="30%" font-style="bold">Địa chỉ: </text>
+			<text align="left" width="70%">$appSession.getTool().escape($company_address)</text>
+	</line>
+	#end
+	<line>
+		<text align="left" width="30%" font-style="bold">Số đặt hàng: </text>
+		<text align="right" width="70%">$order_no - $appSession.getFormats().getDATE().formatWith($order_date, "DD/MM/YYYY - hh:mm")</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Số hóa đơn: </text>
+		<text align="right" width="70%">$receipt_no - $appSession.getFormats().getDATE().formatWith($receipt_date, "DD/MM/YYYY - hh:mm")</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Nhân viên: </text>
+		<text align="right" width="70%">$cashier_name</text>
+	</line>
+	<line>
+		<text align="left" width="30%" font-style="bold">Khách hàng: </text>
+		<text align="left" width="70%">$appSession.getTool().escape($customer_name) #if($customer_name == "") $appSession.getTool().escape($delivery_name) #if($delivery_name == "")  #end #end</text>
+	</line>
+	<line>
+	   <text hr = "-"></text>
+	</line>
+	#set( $no = 1 )
+	#set( $subTotal = $mSale.getTotal())
+	#set( $itemCount = $mSale.getItemCount())
+	#set( $discount = $mSale.getDiscount())
+	#set( $service = $mSale.getService())
+	#set( $vat = $mSale.getTax())
+	#set( $total = $appSession.getTool().substract($subTotal, $discount))
+	#set( $total = $appSession.getTool().add($total, $service))
+	#set( $total = $appSession.getTool().add($total, $vat))
+	
+	#foreach ($sale_detail_item in $mSale.getProductList().Rows)
+		#set( $sale_product_id = $appSession.getTool().getRowStringValue($sale_detail_item, "id"))
+		#set( $product_name = $appSession.getTool().getRowStringValue($sale_detail_item, "name"))
+		
+		#set( $description = $appSession.getTool().getRowStringValue($sale_detail_item, "description"))
+		#set( $currency_id = $appSession.getTool().getRowStringValue($sale_detail_item, "currency_id"))
+		#set( $type_name = $appSession.getTool().getRowStringValue($sale_detail_item, "type_name"))
+		#set( $attribute_name = $appSession.getTool().getRowStringValue($sale_detail_item, "attribute_name"))
+		#set( $unit_price = $appSession.getTool().getRowDoubleValue($sale_detail_item, "unit_price"))
+		#set( $quantity = $appSession.getTool().getRowDoubleValue($sale_detail_item, "quantity"))
+		#set( $amount = $appSession.getTool().getRowDoubleValue($sale_detail_item, "amount"))
+		
+	
+		<line>
+			<text align="left" width="100%">$appSession.getTool().escape($product_name) - $appSession.getTool().escape($attribute_name) - $appSession.getTool().escape($type_name)</text>
+		</line>
+		<line>
+		<text align ="left" width="5%"></text>
+		<text align ="left" width="45%">$appSession.getFormats().getDOUBLE().format($quantity) x $appSession.getCurrency().format($currency_id, $unit_price)</text>
+		<text align ="right" width="50%">$appSession.getCurrency().format($currency_id, $amount)</text>
+	</line>
+	#end
+	<line>
+	 <text hr="-"></text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Tổng tiền:</text>
+		<text align="right" width="50%" font-style="bold"> $appSession.getCurrency().format($company_curreny_id, $subTotal)</text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Giảm giá:</text>
+		<text align="right" width="50%" font-style="bold"> $appSession.getCurrency().format($company_curreny_id, $discount)</text>
+	</line>
+	
+	<line>
+		<text align="left" width="50%" font-style="bold">Tổng cộng:</text>
+		<text align="right" width="50%" font-style="bold" font-size="17"> $appSession.getCurrency().format($company_curreny_id, $total)</text>
+	</line>
+	<line>
+		<text hr="-"></text>
+	</line>
+	<line>
+		<text align="left" width="50%" font-style="bold">Thanh toán:</text>
+		<text align="right" width="50%" font-style="bold"></text>
+	</line>
+	#foreach ($r_payment in $mSale.getPaymentList().Rows)
+		#set( $payment_name = $appSession.getTool().getRowStringValue($r_payment, "payment_name"))
+		#set( $currency_id = $appSession.getTool().getRowStringValue($r_payment, "currency_id"))
+		#set( $currency_code = $appSession.getTool().getRowStringValue($r_payment, "currency_code"))
+		#set( $payment_amount = $appSession.getTool().getRowDoubleValue($r_payment, "amount"))
+		<line>   
+			<text align ="left" width="2%" font-style="bold"></text>	
+			<text align ="left" width="47%" font-style="bold">$payment_name - ($currency_code)</text>
+			<text align ="right" width="50%" font-style="bold" font-size="17">$appSession.getCurrency().format($currency_id, $payment_amount)</text>
+		</line>
+	#end
+	
+	#if($delivery_name != "")
+		<line>
+			<text hr="-"></text>
+		</line>
+		
+		<line><text align="left" font-style="bold">Thông tin giao hàng:</text> </line>
+		<line>
+			<text align ="left" width="30%">Ngày: </text>
+			<text align="left" width="70%">$appSession.getFormats().getDATE().formatWith($delivery_date, "DD/MM/YYYY hh:mm")</text>	
+		</line>
+		<line>
+			<text align ="left" width="30%">Người nhận: </text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_name)</text>
+		</line>
+		<line>
+			<text align ="left" width="30%">Điện thoại:</text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_tel)</text>
+		</line>
+		<line>
+			<text align ="left" width="30%">Giao đến:</text>
+			<text align ="left" width="70%">$appSession.getTool().escape($delivery_address),  $appSession.getTool().escape($delivery_ward), $appSession.getTool().escape($delivery_dist), $appSession.getTool().escape($delivery_city), $appSession.getTool().escape($delivery_to)</text>
+		</line>
+		#if($delivery_description != "")
+			<line>
+				<text align ="left" width="30%">Ghi chú:</text>
+				<text align ="left" width="70%">$appSession.getTool().escape($delivery_description)</text>
+			</line>
+		#end
+	#end
+	#set($sql = "SELECT d1.point, d2.name AS loyalty_name, d3.name AS category_name FROM loyalty_point d1 LEFT OUTER JOIN loyalty d2 ON(d1.loyalty_id = d2.id) LEFT OUTER JOIN loyalty_point_category d3 ON(d1.category_id = d3.id) WHERE d1.rel_id='$sale_id' ORDER BY d1.create_date ASC")
+	#set($dt_point = $appSession.getTier().getDataTable($sql))
+	#foreach ($r_point in $dt_point.Rows)
+		#set( $loyalty_name = $appSession.getTool().getRowStringValue($r_point, "loyalty_name"))
+		#set( $category_name = $appSession.getTool().getRowStringValue($r_point, "category_name"))
+		#set( $point = $appSession.getTool().getRowStringValue($r_point, "point"))
+		<line>
+		<text align ="left" width="80%">$loyalty_name - $category_name</text>
+		<text align ="right" width="20%">$point</text>
+		</line>
+	#end
+	
+	<line><text align="left" font-style="bold">Mã truy xuất:</text> </line>
+	<line><barcode align="center" type="QR_CODE" width="85" height="85">https://fosacha.vn/sale/?sale_id=$sale_id</barcode> </line>
+	
+	#if($company_slogan != "")
+	<line>
+	<text align="center" width="100%">- - - - - - - - -#- - - - - - - - -</text>
+	</line>
+	<line>
+		<text align="center" width="100%" font-style="bold" font-size="10">$appSession.getTool().escape($company_slogan)</text>
+	</line>
+	#end
+</ticket>
+</output>

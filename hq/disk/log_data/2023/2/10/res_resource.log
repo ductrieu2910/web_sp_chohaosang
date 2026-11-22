@@ -1,0 +1,22 @@
+2023-02-10 15:50:47.662835+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: cec31fac-0231-4fc3-d039-fcef1bc97243	resource:ABC > <?php 
+echo $data;
+
+?>
+2023-02-10 15:52:24.725526+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: cec31fac-0231-4fc3-d039-fcef1bc97243	resource:<?php 
+echo $data;
+
+?> > <?php 
+echo $user_id;
+echo $company_id;
+echo $data;
+
+?>
+2023-02-10 15:54:27.238676+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: cec31fac-0231-4fc3-d039-fcef1bc97243	resource:<?php 
+echo $user_id;
+echo $company_id;
+echo $data;
+
+?> > <?php 
+echo $data;
+
+?>

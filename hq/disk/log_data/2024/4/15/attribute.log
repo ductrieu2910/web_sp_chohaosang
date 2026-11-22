@@ -1,0 +1,15 @@
+2024-04-15 08:50:27.038545+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: d6ab65c0-3874-4860-93a1-d0bf563ad5a9	sequence:0 > 710, sequence:0 > 1, sequence: > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 08:50:39.203185+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b9359ca4-4752-4d12-b40c-89e60584f637	sequence:0 > 715, sequence:0 > 1, sequence: > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 08:53:05.463745+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 90062391-78e5-4a19-e0ee-e8d2bfa422f1	sequence:0 > 0.925, sequence:0 > 1, sequence: > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 08:53:31.645515+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 8e188fc6-3ee1-4448-b2ea-7b8cd54a731f	sequence:0 > 0.925, sequence:0 > 1, sequence: > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 08:54:20.206878+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: dc056f6c-77fa-4eac-cd5f-e8203d7e8f6a	sequence:1 > 1000, sequence:3 > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 10:04:51.606601+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 312c4a22-51a5-4035-ad8c-26db579b303b	sequence:1 > 1000, sequence:3 > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 10:06:40.811207+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b8c4bb6f-10fe-42de-e2bf-d44ded6fa93e	sequence:2 > 500, sequence:1 > 1000, sequence:3 > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 10:07:01.76535+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b8c4bb6f-10fe-42de-e2bf-d44ded6fa93e	sequence:500 > 0.5
+2024-04-15 10:07:39.196483+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b8c4bb6f-10fe-42de-e2bf-d44ded6fa93e	sequence:0.5 > 500, sequence:1000 > 1
+2024-04-15 10:17:23.149024+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 9080749c-67bc-43af-8295-45aebb240af0	sequence:3 > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 10:17:44.069448+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 8f69c111-9140-4b35-bf2f-58c2e2dd8562	sequence:3 > 3caafc22-38ce-4b79-e434-e230f045a639
+2024-04-15 10:19:03.05528+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 9080749c-67bc-43af-8295-45aebb240af0	sequence:1 > 400, sequence:400 > 1
+2024-04-15 10:19:34.095474+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 312c4a22-51a5-4035-ad8c-26db579b303b	sequence:1000 > 1, sequence:3caafc22-38ce-4b79-e434-e230f045a639 > 3
+2024-04-15 10:20:01.797408+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 312c4a22-51a5-4035-ad8c-26db579b303b	sequence:1 > 1000
+2024-04-15 10:20:30.437109+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 8f69c111-9140-4b35-bf2f-58c2e2dd8562	sequence:1 > 300, sequence:300 > 1

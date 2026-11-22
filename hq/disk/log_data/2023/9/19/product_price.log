@@ -1,0 +1,76 @@
+2023-09-19 08:39:47.166458+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 6de01f80-f39a-4d10-8143-80e27526cc22	publish:31320 > 30320
+2023-09-19 08:42:06.572501+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4bbb4d47-0a66-4d92-d4ce-1dea23bdf3fd	publish:0 > 1
+2023-09-19 08:45:30.595678+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4bbb4d47-0a66-4d92-d4ce-1dea23bdf3fd	publish:1 > 0
+2023-09-19 13:59:51.586059+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4bbb4d47-0a66-4d92-d4ce-1dea23bdf3fd	publish:0 > 1
+2023-09-19 14:06:06.249696+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4bbb4d47-0a66-4d92-d4ce-1dea23bdf3fd	publish:1 > 0
+2023-09-19 14:31:51.658853+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 36805b5f-9d8b-4e18-e714-ded622126509	publish:1 > 0
+2023-09-19 14:32:09.555818+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 3e8a3bcb-fbcf-43b5-f554-e7835dc376c7	publish:1 > 0
+2023-09-19 14:32:26.726101+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: aa95fc7c-38f8-47ba-d859-5f4fc9391cc6	publish:1 > 0
+2023-09-19 14:32:39.271621+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7ece4fd6-fb24-4828-f106-ad714b858e3d	publish:1 > 0
+2023-09-19 14:33:04.219968+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: fd9713fc-1d1e-4af0-b328-a68287a585f8	publish:1 > 0
+2023-09-19 14:33:16.473163+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 44b1355d-a022-47dd-de07-fc555078d5f5	publish:1 > 0
+2023-09-19 14:33:27.760883+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 82ab904a-082f-4aef-f4b7-3c3c8ead6e83	publish:1 > 0
+2023-09-19 14:33:40.873402+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 9fcfe4c3-3788-426b-ecb2-748d5d3450e3	publish:1 > 0
+2023-09-19 14:33:55.622133+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 861c9b4d-8d52-42af-f903-8a1e72199482	publish:1 > 0
+2023-09-19 14:34:08.83332+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: f3181ab9-f253-4c9d-acd7-2e05a95dc0ca	publish:1 > 0
+2023-09-19 14:34:19.429429+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 661173b6-6ffb-4e7f-b668-1a4ca8a0b788	publish:1 > 0
+2023-09-19 14:34:33.844695+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 181ec506-a868-4ef9-8a0f-08f63e0edd75	publish:1 > 0
+2023-09-19 14:34:47.695553+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: fec3bca3-e17b-4007-dbb4-7628b5fac295	publish:1 > 0
+2023-09-19 14:53:55.809025+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7a7e3cd5-ce33-4453-9342-cf133f0dcb3f	publish:90000 > 83250
+2023-09-19 16:16:07.274884+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 5aad1d78-ed94-499d-9c7c-b9e3b6bc15fc	type_id: > T1.3.6.1, type_id:12000 > 14000, type_id: > be35938b-1345-491d-b18a-97c86cdf6f1a
+2023-09-19 16:16:19.233947+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: e4a8e5d2-1b15-469d-9dc8-4a01688e2603	type_id: > T1.3.6.2, type_id: > be35938b-1345-491d-b18a-97c86cdf6f1a
+2023-09-19 16:52:43.026359+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 6de01f80-f39a-4d10-8143-80e27526cc22	publish:1 > 0
+2023-09-19 16:52:50.698853+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b3fd77b3-a2cf-4630-dc05-101ce9723bdd	publish:1 > 0
+2023-09-19 16:54:12.045039+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7c626a0e-6ff7-4e99-bb3f-7192a82fd726	publish:1 > 0
+2023-09-19 16:54:32.859962+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: a0bc89ea-8b2d-4145-fbc0-632e4ec3bae9	publish:1 > 0
+2023-09-19 16:54:40.404289+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 8ed4cef4-6e18-4b1f-f3f7-8fd6cd7fa232	publish:1 > 0
+2023-09-19 16:55:16.703798+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 6de01f80-f39a-4d10-8143-80e27526cc22	publish:7b5b06ed-5c9b-44d9-b4e0-9db07f6781fd > 78c2eeb6-0ff7-4205-b127-c2f19b371bd7
+2023-09-19 16:55:46.024961+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: ae8c777b-8f44-4db9-9da3-54463cb2bf76	publish:1 > 0
+2023-09-19 16:55:53.147132+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 0fd9b81c-d462-42c4-9503-913d074ed445	publish:1 > 0
+2023-09-19 16:56:07.660876+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: ffa49100-e8f7-401d-a7d8-6411868bd9d9	publish:1 > 0
+2023-09-19 16:56:37.400759+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 9c4329db-a95b-4924-d246-7e24803cadb6	publish:1 > 0
+2023-09-19 16:56:43.337459+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: eafd2922-e8aa-4129-8048-f93110eb4d9c	publish:
+"Quả bí xanh (bí đao) được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec, quy cách 1(+/-0.05)kg/quả. Giá bán 40.500VNĐ/quả. Bảo quản ở nhiệt độ thường. Sử dụng tốt nhất trong vòng 5-7 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+ > "Quả bí xanh (bí đao) được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec, quy cách 1(+/-0.05)kg/quả. Giá bán 40.500VNĐ/quả. Bảo quản ở nhiệt độ thường. Sử dụng tốt nhất trong vòng 5-7 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+, publish:1 > 0
+2023-09-19 16:57:18.555132+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 49059b69-bfbb-462c-abd9-51cc887907a9	publish:1 > 0
+2023-09-19 16:57:23.882759+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 9c9ca5d8-6a74-442a-a48e-989f2356a186	publish:1 > 0
+2023-09-19 16:57:27.508038+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 2e4e6e43-802b-4f10-9c0d-44f31d6d160f	publish:1 > 0
+2023-09-19 16:57:40.242273+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: aaf9b13b-631d-4742-d104-ca9dc793760e	publish:1 > 0
+2023-09-19 16:57:44.513303+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c4778e43-ed37-4eef-ea47-f51ad0db9128	publish:1 > 0
+2023-09-19 16:57:54.264829+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c2b7e2dd-a5c0-4fab-999c-cc54fe519031	publish:1 > 0
+2023-09-19 16:57:58.346752+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 69b01ed6-19f6-4498-b593-667e70cdaf09	publish:1 > 0
+2023-09-19 16:58:02.721082+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 88fa73b0-bd09-475b-b3bf-f338a6a5d305	publish:1 > 0
+2023-09-19 16:58:16.287156+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 63aa3322-6427-4b39-b8bf-464745166806	publish:1 > 0
+2023-09-19 16:58:23.537958+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: a7643428-90e6-43e5-87fa-edcab823f940	publish:1 > 0
+2023-09-19 16:58:27.911487+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 9911cfd7-43b5-42bd-d5fb-c965c0a47a7f	publish:1 > 0
+2023-09-19 16:58:36.054659+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 9d227d18-fb57-46d0-bf10-145f9c8f6d11	publish:1 > 0
+2023-09-19 16:59:18.83017+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 211915c5-a7d8-48d5-c2da-c091f7771e90	publish:1 > 0
+2023-09-19 16:59:23.804752+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7444940-fa34-495c-d691-8a3dde2966d8	publish:1 > 0
+2023-09-19 16:59:54.846744+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: dbbcdb94-91ff-4667-ca82-e5ae5d1123de	publish:1 > 0
+2023-09-19 17:00:57.205223+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 17eaed0b-01e0-4704-e748-aad552ba28ee	publish:1 > 0
+2023-09-19 17:01:01.998162+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: a0bc89ea-8b2d-4145-fbc0-632e4ec3bae9	publish:0 > 1
+2023-09-19 17:01:36.077783+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7867514-c59f-432f-8383-7434cd88a637	publish:'Bắp cải được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec, quy cách 1kg(+/-25)/cây. Giá bán 30.320vnd/kg . Bảo quản ở 6-8 độ C sẽ kéo dài thời gian lưu giữ.Sử dụng tốt nhất trong vòng 3 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+ > 'Bắp cải được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec. Giá bán 30.320vnd/kg . Bảo quản ở 6-8 độ C sẽ kéo dài thời gian lưu giữ.Sử dụng tốt nhất trong vòng 3 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+
+2023-09-19 17:02:01.094282+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: a0bc89ea-8b2d-4145-fbc0-632e4ec3bae9	publish:"Cải thảo được trồng theo tiêu chuẩn VietGap, Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec với quy cách 1(+/-0.5)kg/cây. Giá bán 31.400 VNĐ/kg
+Cải thảo là một loại rau rất giàu dinh dưỡng có đầy đủ vitamin, khoáng chất, chất xơ và chất chống oxy hóa tốt cho sức khỏe,hỗ trợ chức năng gan hoạt động tốt, ngăn ngừa bệnh tim mạch,  tốt cho não bộ, ...
+Bảo quản ở 6-8 độ C sẽ kéo dài thời gian lưu giữ. Sử dụng tốt nhất trong vòng 3 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+ > "Cải thảo được trồng theo tiêu chuẩn VietGap, Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec với quy cách. Giá bán 31.400 VNĐ/kg
+Cải thảo là một loại rau rất giàu dinh dưỡng có đầy đủ vitamin, khoáng chất, chất xơ và chất chống oxy hóa tốt cho sức khỏe,hỗ trợ chức năng gan hoạt động tốt, ngăn ngừa bệnh tim mạch,  tốt cho não bộ, ...
+Bảo quản ở 6-8 độ C sẽ kéo dài thời gian lưu giữ. Sử dụng tốt nhất trong vòng 3 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+
+2023-09-19 17:02:48.259971+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 92d2df44-9f23-43f0-8f98-605a7b0eaee3	publish:"Quả bí xanh (bí đao) được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec, quy cách 1(+/-0.05)kg/quả. Giá bán 40.500VNĐ/quả. Bảo quản ở nhiệt độ thường. Sử dụng tốt nhất trong vòng 5-7 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng -  > "Quả bí xanh (bí đao) được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec. Giá bán 40.500VNĐ/Kg Bảo quản ở nhiệt độ thường. Sử dụng tốt nhất trong vòng 5-7 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+2023-09-19 17:03:16.084594+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: e1c20765-a38e-4192-d0e6-af38410467fc	publish:"Bí đỏ được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec, quy cách 1kg (+/-0.05kg)/quả. Giá bán 27500 VNĐ/quả. Bảo quản ở nhiệt độ thường. Sử dụng tốt nhất trong vòng 3-5 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+ > "Bí đỏ được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec. Giá bán 27.500 VNĐ/Kg. Bảo quản ở nhiệt độ thường. Sử dụng tốt nhất trong vòng 3-5 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+

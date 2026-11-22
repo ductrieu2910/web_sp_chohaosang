@@ -1,0 +1,27 @@
+2023-12-02 08:14:45.224562+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d5c92fae-0a71-458b-8482-c86485f211cd	code:49000 > 57647
+2023-12-02 08:16:22.82594+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d5c92fae-0a71-458b-8482-c86485f211cd	code:57647 > 49000
+2023-12-02 08:17:15.176228+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 79bac79c-de8a-42c5-db03-bfcea31b63e8	code:0 > 1
+2023-12-02 08:17:21.754426+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 76051c07-5015-498a-c67b-3680e39c7e03	code:1 > 0
+2023-12-02 08:37:30.771921+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b96c6f2e-13de-4ce3-f77d-252ce7839cb8	code:26500 > 5883
+2023-12-02 08:46:21.146637+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b96c6f2e-13de-4ce3-f77d-252ce7839cb8	code:1 > 0
+2023-12-02 09:01:47.702908+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b96c6f2e-13de-4ce3-f77d-252ce7839cb8	code:0 > 1
+2023-12-02 09:03:10.392362+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b96c6f2e-13de-4ce3-f77d-252ce7839cb8	code:1 > 0
+2023-12-02 09:36:33.839199+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d5c92fae-0a71-458b-8482-c86485f211cd	code:49000 > 57647
+2023-12-02 09:39:52.627393+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d5c92fae-0a71-458b-8482-c86485f211cd	code:1 > 0
+2023-12-02 09:40:51.472103+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d5c92fae-0a71-458b-8482-c86485f211cd	code:0 > 1
+2023-12-02 09:41:24.419048+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d5c92fae-0a71-458b-8482-c86485f211cd	code:1 > 0
+2023-12-02 09:47:48.012358+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d5c92fae-0a71-458b-8482-c86485f211cd	code:0 > 1
+2023-12-02 11:28:41.446032+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 642b9721-280b-4114-8a2f-a2865486b819	type_id:22000 > 30000
+2023-12-02 11:34:17.202114+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 0d97f8b2-2258-4bf5-cb26-0d1c3856bd86	type_id:25000 > 28000
+2023-12-02 11:46:39.549985+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: e9cff8bb-63e4-4302-f3b8-2c08ad887ee4	type_id:20000 > 21000
+2023-12-02 11:46:50.367064+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 43c29f8c-05f8-421d-8f08-65a26940555b	type_id:20000 > 22000
+2023-12-02 11:47:37.637338+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 1f7deb08-ad31-4c27-962e-aaffd5c74a38	type_id:21000 > 22000
+2023-12-02 12:35:49.2749+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d5c92fae-0a71-458b-8482-c86485f211cd	code:57647 > 49000
+2023-12-02 13:49:11.767276+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 330deb0d-4d3f-444f-bb3f-1d46f0209b25	code:35294 > 52941
+2023-12-02 14:43:00.33133+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 2f23f253-b53d-4901-ddc3-6e5784448c8d	code:0 > 1
+2023-12-02 15:21:28.960231+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7867514-c59f-432f-8383-7434cd88a637	code:30320 > 26600, code:'Bắp cải được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec. Giá bán 30.320vnd/kg . Bảo quản ở 6-8 độ C sẽ kéo dài thời gian lưu giữ.Sử dụng tốt nhất trong vòng 3 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+ > 'Bắp cải được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec. Giá bán 26.600vnd/kg . Bảo quản ở 6-8 độ C sẽ kéo dài thời gian lưu giữ.Sử dụng tốt nhất trong vòng 3 ngày kể từ thời gian đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+
+2023-12-02 16:56:47.481246+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7a728184-ae55-46ce-8555-695f6991ac3f	code:0 > 1

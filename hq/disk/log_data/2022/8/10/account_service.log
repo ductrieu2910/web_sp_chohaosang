@@ -1,0 +1,6 @@
+2022-08-10 07:20:18.465685+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 9f032f06-68d8-452b-b3da-5249c4b0028f	sequence:0.005 > 0.05
+2022-08-10 09:21:31.525927+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 9f032f06-68d8-452b-b3da-5249c4b0028f	sequence:0.05 > 0.03
+2022-08-10 09:22:55.478594+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 02078823-a49a-4f8e-b9b5-205846196cbc	sequence:0.05 > 0.02
+2022-08-10 09:38:40.31568+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: c7db8470-d1c5-490d-a99b-2f195cd93363	sequence:Dịch vụ 5% > Dịch vụ 2%, sequence:0.05 > 0.02
+2022-08-10 09:38:54.748843+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: c7db8470-d1c5-490d-a99b-2f195cd93363	sequence:SERVICE > DISCOUNT
+2022-08-10 09:39:12.868641+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: 02078823-a49a-4f8e-b9b5-205846196cbc	sequence:Giảm giá 5% > Giảm giá 2%

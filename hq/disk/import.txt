@@ -1,0 +1,36 @@
+no	code	name	gender	last_name	middle_name	first_name	phone	Điện thoại dđ (Cty cấp)	email	address	id_number	job_title_id	department_id
+1	VIFO.098	Phạm Thị Minh Hằng	Nữ	Phạm	Thị Minh	Hằng	934566395		minhhang@vifotec.com	Căn B2010 Osaka Hoàng Liệt, Hoàng Mai, Hà Nội	37191007194	1	1
+2	VIFO.003	Bùi Thị Phương	Nữ	Bùi	Thị	Phương	989803184	936326679	buiphuong@vifotec.com	72G Trần Hưng Đạo Hoàn Kiếm Hà Nội 	38189047468	2	2
+3	VIFO.022	Trần Thị Thùy Dương	Nữ	Trần	Thị Thùy	Dương	886101093		thuyduong@vifotec.com	458 Minh Khai, Hà Nội	17193000191	3	2
+4	VIFO.080	Trương Thu Thủy	Nữ	Trương	Thu	Thủy	913627476		thuthuy@vifotec.com	27 ngõ 52/19 Ngọc Lâm, Long Biên, Hà Nội 	1176018504	4	2
+5	VIFO.056	Nguyễn Thị Hằng	Nữ	Nguyễn	Thị	Hằng	337510438		nguyenhang@vifotec.com	Vân Sơn, Triệu Sơn, Thanh Hóa	38197005841	5	2
+7	VIFO.109	Phan Thị Hương Lan	Nữ	Phan	Thị Hương	Lan	336857675		hươnglan@vifotec.com	Vệ Dương, Tân Phúc, Ân Thi, Hưng Yên	33301007338	6	2
+8	VIFO.027	Trần Thị Thanh Xuân	Nữ	Trần	Thi Thanh	Xuân	966137585		thanhxuan@vifotec.com	Nhà 206 B4, ngách 23/94 Ngõ 120 Tân Mai, Hoàng Mai, Hà Nội	34198009746	7	3
+9	VIFO.058	Nguyễn Thùy Trang	Nữ	Nguyễn	Thùy	Trang	368294909		thuytrang@vifotec.com	Nguyệt Lâm 1, Vũ Bình, Kiến Xương, Thái Bình	34303006155	5	3
+10	VIFO.065	Bùi Thị Thái	Nữ	Bùi	Thị	Thái	375558882		buithai@vifotec.com 	Liên Vũ, Lạc Sơn, Hòa Bình	113478755	5	3
+11	VIFO.082	Vũ Thanh Hương	Nữ	Vũ	Thanh	Hương	852169957		thanhhuong@vifotec.com	Phương Định, Trực Ninh, Nam Định	36300007184	5	3
+12	VIFO.111	Nguyễn Thị Điệp	Nữ	Nguyễn	Thị	Điệp	356088080		nguyendiep@vifotec.com	Đồng Phố, Tân Dân, Phú Xuyên, HN	1198018707	5	3
+13	VIFO.073	Hà Văn Mạnh	Nam	Hà	Văn	Mạnh	974660681		vanmanh@vifotec.com	Nga An, Nga Sơn, Thanh Hóa	38098019383	8	4
+14	VIFO.084	Nguyễn Tuấn Anh	Nam	Nguyễn	Tuấn	Anh	363630106		tuananh@vifotec.com	Thôn 8, xã Nga Tân, Huyện Nga sơn, Thanh Hóa	38098007695	8	4
+15	VIFO.096	Phạm Văn Vũ	Nam	Phạm	Văn	Vũ	972040559		phamvu@vifotec.com	xóm 9, khánh thượng, yên mô, ninh bình	37091013206	5	4
+16	VIFO.057	Lê Thị Thơm 	Nữ	Lê	Thị	Thơm	975764103		  lethom@vifotec.com	phòng 210, C10, tập thể Kim Liên, Đống đa,HN	17183001265	9	5
+17	VIFO.018	Nguyễn Thị Hồng Yến 	Nữ	Nguyễn	Thị Hồng	Yến	394848832		hongyen@vifotec.com	Xóm 6, tổ 7, Lĩnh Nam, Hoàng Mai, Hà Nội 	1183028590	10	5
+18	VIFO.019	Vũ Thị Phương Hảo 	Nữ	Vũ	Thị Phương	Hảo	359672882		phuonghao@vifoec.com	Tổ 4 - Phường Lĩnh Nam - Q. Hoàng Mai, HN 	1177019201	10	5
+19	VIFO.040	Nguyễn Thị Mỹ Thiều	Nữ	Nguyễn	Thiị Mỹ	Thiều	973756613		mythieu@vifotec.com	Tổ 17, Lĩnh Nam. Hoàng Mai, Hà Nội	1186004536	10	5
+20	VIFO.046	Nguyễn Thị Thúy	Nữ	Nguyễn	Thị	Thúy	823655479		nguyenthuy@vifotec.com	Khuyến Lương,Trần phú, Hoàng Mai, Hà Nội	1174005095	5	5
+21	VIFO.045	Nguyễn Thị Minh Hồng	Nữ	Nguyễn	Thị Minh	Hồng	385095520	nghỉ việc từ 01/11/2021 quay lại từ 10/3/2022	minhhong@vifotec.com	Tổ 8, Lĩnh Nam, Hoàng Mai, Hà Nội	1172000555	5	5
+22	VIFO.079	Hoàng Thị Hương	Nữ	Hoàng	Thị	Hương	343746788		hoanghuong@vifotec.com	Mỹ Thắng, Nghi Hương, Cửa Lò, Nghệ An	40170012202	5	5
+23	VIFO.078	La Văn Đạt	Nam	La	Văn	Đạt	987266854		vandat@vifotec.com	Đào Tiến, Hào Phú, Sơn Dương, Tuyên Quang	8090011018	11	5
+24	VIFO.076	Nguyễn Hữu Tài	Nam	Nguyễn	Hữu	Tài	366570797		huutai@vifotec.com	Cam Hiếu, Cam Lộ, Quảng Trị	45201002262	12	5
+25	VIFO.088	Trần Tiến Nam	Nam	Trần	Tiến	Nam	973069616		tiennam@vifotec.com	Tổ 8, Phường Quang Trung, Tp.Thái Nguyên, Thái Nguyên	19075015124	13	5
+26	VIFO.104	Trần Tuấn Linh	Nam	Trần	Tuấn	Linh	985150672		tranlinh@vifotec.com	TDP An Lạc, tt Trâu Quỳ, Gia Lâm, Hà Nội	34077014305	14	5
+27	VIFO.093	Nguyễn Văn Tuyên	Nam	Nguyễn	Văn	Tuyên	978542688		vantuyen@vifotec.com	quảng tiến, tp.Sầm Sơn, Thanh Hóa	38068007030	5	5
+28	VIFO.017	Nguyễn Quảng Anh	Nam	Nguyễn	Quảng	Anh	333292659		nguyenanh@vifotec.com	Tân Mỹ, Chiêm Hóa, Tuyên Quang	8092001303	11	5
+29	VIFO.071	Sùng Thị Thương	Nữ	Sùng	Thị	Thương	338659879		sungthuong@vifotec.com	Liên Mạc, Mê Linh, Hà Nội	10190000507	5	5
+30	VIFO.091	Nguyễn Thị Vân Anh	Nữ	Nguyễn	Thị Văn	Anh	388582942		vananh@vifotec.com	TDP Nguyên Xá 1, Minh Khai, Bắc Từ Liêm, Hà Nội	83180014190	5	5
+31	VIFO.094	Nguyễn Quang Chiến	Nam	Nguyễn	Quang	Chiến	393280122		quangchien@vifotec	TDP Nguyên Xá 1, Minh Khai, Bắc Từ Liêm, Hà Nội	27081009439	13	5
+32	VIFO.100	Nguyễn Thị Thái	Nữ	Nguyễn	Thị	Thái	978857750		nguyenthai@vifotec	Xuân Đỉnh, Bắc Từ Liêm, Hà Nội	40183001816	5	5
+33	VIFO.091	Nguyễn Thanh Thúy	Nữ	Nguyễn	Thanh	Thúy	973668894		thanhthuy@vifotec.com	Bắc Từ Liêm, Hà Nội	1194007787	5	5
+34	VIFO.103	Hoàng Thị Bích Hồng	Nữ	Hoàng	Thị Bích	Hồng	372718046		bichhong@vifotec.com	Thôn Ón Cáy, Tân Mỹ, Chiêm Hóa, Tuyên Quang	8303003896	5	5
+35	VIFO.107	Phan Quỳnh Như	Nữ	Phan	Quỳnh	Như	967426019		quynhnhu@vifotec.com	An Dũng, Đức Thọ, Hà Tĩnh	42301008184	15	6
+36	VIFO.	Lê Thị Ngọc Ngoan	Nữ	Lê	Thị Ngọc	Ngoan	335659917		ngocngoan@vifotec.com			15	6

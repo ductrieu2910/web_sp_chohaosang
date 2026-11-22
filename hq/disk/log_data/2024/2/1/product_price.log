@@ -1,0 +1,8 @@
+2024-02-01 08:14:41.026954+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: ddec3a88-a39e-47b0-a469-b7589580e6b3	expiration_date:1 > 0
+2024-02-01 08:14:46.080821+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 91d53b4f-2364-4961-c1b5-cff4d2f3d6d6	expiration_date:0 > 1
+2024-02-01 09:32:00.567862+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 93faadf7-184d-4a80-f71e-d23b0d4f0e79	expiration_date:183200 > 187800
+2024-02-01 09:32:52.019944+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 25a6f2bb-e54f-4e6d-8153-200de9f5ba86	expiration_date:31200 > 32000
+2024-02-01 10:23:55.10052+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 10fd33ec-b2f5-48ab-becc-e9cd31ff79b0	expiration_date:24150 > 25000, expiration_date: > 0
+2024-02-01 10:24:03.335036+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 10fd33ec-b2f5-48ab-becc-e9cd31ff79b0	expiration_date:0 > 1
+2024-02-01 10:43:01.144513+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: ddec3a88-a39e-47b0-a469-b7589580e6b3	expiration_date:0 > 1
+2024-02-01 10:44:33.21246+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: ddec3a88-a39e-47b0-a469-b7589580e6b3	expiration_date:1 > 0

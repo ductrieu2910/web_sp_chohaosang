@@ -1,0 +1,42 @@
+2024-01-08 08:22:19.928568+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: f13ecdcc-0c7e-4d91-b02f-a38b637f675c	expiration_date:0 > 1
+2024-01-08 13:16:43.490898+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b11e3a3f-1df8-4d5a-de6c-81b0f0279514	expiration_date:13000 > 13889, expiration_date:9080749c-67bc-43af-8295-45aebb240af0 > 82f2c055-bf86-4daa-f6d6-81d7c7617db0, expiration_date:be35938b-1345-491d-b18a-97c86cdf6f1a > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2024-01-08 13:16:59.625548+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b11e3a3f-1df8-4d5a-de6c-81b0f0279514	expiration_date:0 > 1
+2024-01-08 13:18:27.015184+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7339366-b163-457c-c69b-2a844d4c35ce	expiration_date: > e741709c-6309-4704-a6dc-e339a8b4bf7f
+2024-01-08 13:18:31.111111+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7339366-b163-457c-c69b-2a844d4c35ce	expiration_date:0 > 1
+2024-01-08 13:20:12.0119+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 18ece03b-fd6b-47fb-d866-df9a402b6df3	expiration_date:0 > 1
+2024-01-08 13:20:57.893449+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 8364f032-5327-4e6b-8d71-28bc3d87f0b0	expiration_date:41666 > 30556, expiration_date:0 > 1
+2024-01-08 13:22:36.954195+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 42dc3feb-9179-4af1-e3b5-bbabee44ac62	expiration_date:0 > 1
+2024-01-08 13:23:36.320492+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7e734b71-dd15-4d24-952c-7934af61528e	expiration_date:30600 > 30556, expiration_date:0 > 1
+2024-01-08 13:24:57.338086+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7e734b71-dd15-4d24-952c-7934af61528e	expiration_date:1 > 0
+2024-01-08 13:25:07.524925+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 8364f032-5327-4e6b-8d71-28bc3d87f0b0	expiration_date:1 > 0
+2024-01-08 13:25:19.440528+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7339366-b163-457c-c69b-2a844d4c35ce	expiration_date:1 > 0
+2024-01-08 13:25:31.200397+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 42dc3feb-9179-4af1-e3b5-bbabee44ac62	expiration_date:1 > 0
+2024-01-08 13:25:39.411469+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 18ece03b-fd6b-47fb-d866-df9a402b6df3	expiration_date:1 > 0
+2024-01-08 13:25:48.615631+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b11e3a3f-1df8-4d5a-de6c-81b0f0279514	expiration_date:1 > 0
+2024-01-08 13:27:02.620139+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7e734b71-dd15-4d24-952c-7934af61528e	expiration_date:58e68047-ad26-4e3e-98eb-8b8e915d11c4 > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2024-01-08 13:27:04.658757+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7e734b71-dd15-4d24-952c-7934af61528e	expiration_date:0 > 1
+2024-01-08 13:27:44.752906+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7e734b71-dd15-4d24-952c-7934af61528e	expiration_date:1 > 0
+2024-01-08 13:28:07.206115+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b11e3a3f-1df8-4d5a-de6c-81b0f0279514	expiration_date:13889 > 20883, expiration_date:0 > 1
+2024-01-08 13:28:43.16493+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b11e3a3f-1df8-4d5a-de6c-81b0f0279514	expiration_date:20883 > 20833
+2024-01-08 13:31:18.381622+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7339366-b163-457c-c69b-2a844d4c35ce	expiration_date:0 > 1
+2024-01-08 13:31:55.477329+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7339366-b163-457c-c69b-2a844d4c35ce	expiration_date:20833 > 16667
+2024-01-08 13:32:38.800764+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 42dc3feb-9179-4af1-e3b5-bbabee44ac62	expiration_date:0 > 1
+2024-01-08 13:33:01.984849+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 8364f032-5327-4e6b-8d71-28bc3d87f0b0	expiration_date:0 > 1
+2024-01-08 13:33:25.107466+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7e734b71-dd15-4d24-952c-7934af61528e	expiration_date:0 > 1
+2024-01-08 13:35:01.730386+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7e734b71-dd15-4d24-952c-7934af61528e	expiration_date:1 > 0
+2024-01-08 13:35:26.907292+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: c7339366-b163-457c-c69b-2a844d4c35ce	expiration_date:1 > 0
+2024-01-08 13:35:39.227478+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: b11e3a3f-1df8-4d5a-de6c-81b0f0279514	expiration_date:1 > 0
+2024-01-08 13:37:31.669939+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 42dc3feb-9179-4af1-e3b5-bbabee44ac62	expiration_date:1 > 0
+2024-01-08 13:37:48.838784+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 8364f032-5327-4e6b-8d71-28bc3d87f0b0	expiration_date:1 > 0
+2024-01-08 13:55:08.639891+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d6698bd0-ffed-482b-accf-c923777dc2d5	expiration_date:1 > 0
+2024-01-08 15:03:10.493251+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 18ece03b-fd6b-47fb-d866-df9a402b6df3	expiration_date:0 > 1
+2024-01-08 15:04:06.312067+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 18ece03b-fd6b-47fb-d866-df9a402b6df3	expiration_date:1 > 0
+2024-01-08 17:02:34.602328+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 3f7ae1a0-2002-484b-a817-ea82e459e48e	expiration_date:27600 > 12000, expiration_date:Cải xoong được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec, quy cách 400 (+/-25)gr/gói. Giá bán 27.600VNĐ/gói. Bảo quản ở 6-8 độ C sẽ kéo dài thời gian lưu giữ.Sử dụng tốt nhất trong vòng 2 ngày kể từ thời gian đóng gói.
+Sử dụng tốt nhất trong vòng 02 ngày kể từ ngày đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+ > Cải xoong được trồng theo tiêu chuẩn VietGAP (TCVN 11892-1:2017). Quản lý chất lượng trên phần mềm VfSC. Đóng gói tại Vifotec, quy cách 400 (+/-25)gr/gói. Giá bán 12.000VNĐ/gói. Bảo quản ở 6-8 độ C sẽ kéo dài thời gian lưu giữ.Sử dụng tốt nhất trong vòng 2 ngày kể từ thời gian đóng gói.
+Sử dụng tốt nhất trong vòng 02 ngày kể từ ngày đóng gói.
+- Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng - 
+
+2024-01-08 17:02:37.400793+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 3f7ae1a0-2002-484b-a817-ea82e459e48e	expiration_date: > e741709c-6309-4704-a6dc-e339a8b4bf7f
+2024-01-08 17:30:30.672194+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: dd5909cc-5a48-47c9-dd4a-f189b5dec264	expiration_date:0 > 1

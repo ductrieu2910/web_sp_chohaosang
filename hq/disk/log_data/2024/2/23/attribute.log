@@ -1,0 +1,5 @@
+2024-02-23 10:28:42.299037+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b8c4bb6f-10fe-42de-e2bf-d44ded6fa93e	sequence:500 > 2
+2024-02-23 10:29:14.959904+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b8c4bb6f-10fe-42de-e2bf-d44ded6fa93e	sequence:1 > 2, sequence:2 > 1
+2024-02-23 10:30:55.506715+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b8c4bb6f-10fe-42de-e2bf-d44ded6fa93e	sequence:1 > 111111
+2024-02-23 10:47:21.689406+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b8c4bb6f-10fe-42de-e2bf-d44ded6fa93e	sequence:2 > 1, sequence:111111 > 2
+2024-02-23 10:48:23.613909+07		user_id=aa2e0e6c-ee4a-4e1d-88f7-f753c625b284		id: b8c4bb6f-10fe-42de-e2bf-d44ded6fa93e	sequence:1 > 2, sequence:2 > 1

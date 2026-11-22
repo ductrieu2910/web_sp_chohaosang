@@ -1,0 +1,13 @@
+2022-07-06 09:48:23.938698+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: b97af62a-afe0-4374-8722-e70135b0b344	parent_id:Rau > Rau củ, parent_id:99 > 1
+2022-07-06 09:48:58.201857+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 52a1d22e-efb4-4614-c0f5-59d7ddbcbe9c	parent_id:SP002 > SP
+2022-07-06 09:49:19.387493+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: b97af62a-afe0-4374-8722-e70135b0b344	parent_id:SP > SP01
+2022-07-06 09:50:26.439363+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 163706f6-324a-43fe-8f30-51b518192e94	parent_id:SP05 > SP02, parent_id:99 > 2
+2022-07-06 09:50:50.064489+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 8e3dda86-3008-4ea7-cad8-8851574a7e85	parent_id:SP06 > SP04, parent_id:Thuỷ sản > Thuỷ hải sản, parent_id:99 > 3
+2022-07-06 09:51:09.420843+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: f8e746c3-0bba-421e-e896-73b03c038a3d	parent_id:SP03 > SP04, parent_id:99 > 4
+2022-07-06 09:51:43.891687+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: f894f3ba-b259-41ef-a8fd-bb38ee8ed130	parent_id:SP09 > SP05, parent_id:Sữa > Trứng sữa, parent_id:99 > 5
+2022-07-06 09:52:02.754119+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 3e9c8b16-367d-4037-d8c6-e3d8cd3f296a	parent_id:SP07 > SP06, parent_id:99 > 6
+2022-07-06 09:52:29.474128+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 750e4ee2-390d-48c7-e505-4eeeb8957251	parent_id:SP08 > SP07, parent_id:Đồ khô > Sản phẩm khô, parent_id:99 > 7
+2022-07-06 09:52:51.280419+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 4ac11351-d059-4d1e-81ce-233fdb5df8e2	parent_id:SP13 > SP08, parent_id:99 > 8
+2022-07-06 09:53:15.879064+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: 8e3dda86-3008-4ea7-cad8-8851574a7e85	parent_id:SP04 > SP03
+2022-07-06 16:46:30.768398+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: bbed748d-e66c-4145-9b19-a531a4533ecb	parent_id:SP040 > SP05, parent_id:99 > 5
+2022-07-06 16:46:42.815603+07		user_id=5335dbf5-ec2c-49a7-80af-5d60ea691ab6		id: bbed748d-e66c-4145-9b19-a531a4533ecb	parent_id:Trứng > Trứng sữa

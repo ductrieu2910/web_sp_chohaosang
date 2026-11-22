@@ -1,0 +1,111 @@
+2023-09-14 09:30:52.149211+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 6a30e948-5844-455e-cd15-b9794cc6c2ff	type_id:0 > 100000
+2023-09-14 09:31:02.453301+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 97af9b3b-ac6b-4e0a-ce0d-c75fce20f309	type_id:0 > 100000
+2023-09-14 09:31:08.829293+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 7deca6d8-4d44-4288-bd7c-4f53853bdf03	type_id:0 > 100000
+2023-09-14 09:31:23.374508+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: b935319c-e42a-4a6b-845d-2476904839d6	type_id:0 > 100000, type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:31:29.104217+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 6a30e948-5844-455e-cd15-b9794cc6c2ff	type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:31:34.57938+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 97af9b3b-ac6b-4e0a-ce0d-c75fce20f309	type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:31:42.281309+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 7deca6d8-4d44-4288-bd7c-4f53853bdf03	type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:32:23.197492+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 45d65fed-55d0-4d7e-b571-a4ddf8ccf4d7	type_id:0 > 100000, type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:32:32.436343+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 3f3d97f6-ddae-44a4-f0e5-bd75e4347654	type_id:0 > 100000, type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:32:47.452265+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: a4678f7a-8cda-4b90-d451-5a146d081778	type_id:0 > 100000, type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:32:57.29547+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 5f7f2753-237e-46e8-cde1-4b6692087d41	type_id:0 > 100000, type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:33:08.856406+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: fff83d95-bf5f-4c06-f620-0b629f0c833f	type_id:0 > 100000, type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:33:21.786623+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 361f1ec4-9ce5-426d-aa13-637cddc155c8	type_id:0 > 100000, type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 09:33:36.924261+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 40720f4c-7e72-4b44-a257-50a9b6f1c5f4	type_id:0 > 100000, type_id: > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:33:46.899888+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: ee45f2a0-d3fa-4bfd-e063-b9d34e688279	type_id:0 > 100000, type_id: > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:33:56.064796+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 67ad1c2b-55fa-4714-e500-aeb9483fcf61	type_id:0 > 100000, type_id: > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:34:04.691627+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 6a30e948-5844-455e-cd15-b9794cc6c2ff	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:34:11.779668+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 97af9b3b-ac6b-4e0a-ce0d-c75fce20f309	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:34:16.796381+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 7deca6d8-4d44-4288-bd7c-4f53853bdf03	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:34:22.109211+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: b935319c-e42a-4a6b-845d-2476904839d6	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:34:28.799092+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 45d65fed-55d0-4d7e-b571-a4ddf8ccf4d7	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:34:35.985048+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 3f3d97f6-ddae-44a4-f0e5-bd75e4347654	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:34:42.680572+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: a4678f7a-8cda-4b90-d451-5a146d081778	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:34:54.969965+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 5f7f2753-237e-46e8-cde1-4b6692087d41	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:35:04.822709+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: fff83d95-bf5f-4c06-f620-0b629f0c833f	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:35:13.905779+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 361f1ec4-9ce5-426d-aa13-637cddc155c8	type_id:96ded03d-2999-4b03-c483-fc21bf374ba5 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:38:21.045016+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: d00cf4af-190c-4920-af20-432136b577ab	publish:0ebcac8c-02af-4192-f2b9-a5171fd45203 > d836875c-453f-4a9f-f871-417c3a9b5d8a
+2023-09-14 09:44:24.972743+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish: > Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 55.000 vnđ/ túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+
+2023-09-14 09:45:14.96167+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish:Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 55.000 vnđ/ túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+ > Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 55.000 vnđ/túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+
+2023-09-14 09:51:46.174321+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish:d836875c-453f-4a9f-f871-417c3a9b5d8a > be35938b-1345-491d-b18a-97c86cdf6f1a
+2023-09-14 10:26:07.262285+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 016759b7-f2eb-4265-b990-89db24af1e76	publish: > 0
+2023-09-14 10:34:43.793601+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: eaf0b443-9910-433a-f827-74b0112578de	type_id:35000 > 48000
+2023-09-14 14:00:45.866866+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 2cf83831-03dd-4df0-e5bd-0a25013d0a4c	type_id:34234ae8-8c9d-4389-e599-59f1e7c28ad3 > 3b5c5496-c70a-42af-c6b8-c03581662f55
+2023-09-14 14:00:48.297738+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish:50000 > 150000, publish:Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 55.000 vnđ/túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+ > Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 150.000 vnđ/túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+, publish:34234ae8-8c9d-4389-e599-59f1e7c28ad3 > eaa99b55-dc29-4ea1-de8b-c51945b9eaac
+2023-09-14 15:33:05.192947+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 5f78dea8-3bf2-4940-8fe6-95e136b6c39a	type_id: > 96ded03d-2999-4b03-c483-fc21bf374ba5
+2023-09-14 16:19:01.213136+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish:150000 > 135000, publish:Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 150.000 vnđ/túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+ > Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 135.000 vnđ/túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+
+2023-09-14 16:19:12.817399+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish:Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 135.000 vnđ/túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+ > Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 135.000 vnđ/túi 3kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+
+2023-09-14 16:20:28.601431+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish:Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 2kg. Giá bán 135.000 vnđ/túi 3kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+ > Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 3kg. Giá bán 135.000 vnđ/túi 3kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+
+2023-09-14 16:42:03.452997+07		user_id=3fb688b2-9751-4ed6-a1ad-af079c6f4994		id: 2cf83831-03dd-4df0-e5bd-0a25013d0a4c	type_id:3b5c5496-c70a-42af-c6b8-c03581662f55 > 34234ae8-8c9d-4389-e599-59f1e7c28ad3
+2023-09-14 16:42:10.343056+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish:eaa99b55-dc29-4ea1-de8b-c51945b9eaac > 34234ae8-8c9d-4389-e599-59f1e7c28ad3
+2023-09-14 16:42:26.28742+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 7d326272-efad-484b-e6e2-f03b4d6d628d	publish:135000 > 45000, publish:Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 3kg. Giá bán 135.000 vnđ/túi 3kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+ > Gạo TBR97 được trồng tại ruộng rươi xã Tiền Phong, huyện Vĩnh Bảo, Hải Phòng một năm chỉ có 1 vụ Đông Xuân.
+Không sử dụng thuốc bảo vệ thực vật, không hóa chất hương liệu, không chất bảo quản.
+- Sử dụng phân bón hữu Farmtech của công ty FTV Việt Nam
+- Được Vifotec kiểm tra chất lượng đóng túi 1kg. Giá bán 45.000 vnđ/túi 1kg
+"Miễn phí giao hàng với các đơn hàng có giá trị thuộc phạm vi áp dụng."
+
+2023-09-14 19:34:29.608012+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 3a8dd900-c505-4330-9e8c-ad5f36fefcad	publish:0 > 1
+2023-09-14 19:35:15.416685+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 3a8dd900-c505-4330-9e8c-ad5f36fefcad	publish:1 > 0
+2023-09-14 19:36:59.056757+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4bbb4d47-0a66-4d92-d4ce-1dea23bdf3fd	publish:1 > 0
+2023-09-14 19:37:31.274026+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 4bbb4d47-0a66-4d92-d4ce-1dea23bdf3fd	publish:0 > 1
+2023-09-14 19:59:01.147802+07		user_id=8db0c026-f747-48fc-ab89-415b10860ce8		id: 3a8dd900-c505-4330-9e8c-ad5f36fefcad	publish:0 > 1
