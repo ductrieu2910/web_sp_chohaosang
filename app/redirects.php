@@ -40,6 +40,12 @@ function removedPageRedirects()
 		"reset" => "/",
 		"order" => "/",
 		"order_detail" => "/",
+		// Giỏ hàng / thanh toán cũ: đã thay bằng giỏ hàng + form đặt hàng gửi Google Sheet (assets/js/ocop-cart.js)
+		"card" => "local:",
+		"checkout" => "local:",
+		"paid" => "local:",
+		"payment" => "local:",
+		"index_cart" => "local:",
 		"product_popup" => "local:",
 		"product" => "local:",
 	];

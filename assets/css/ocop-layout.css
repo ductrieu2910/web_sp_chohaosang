@@ -277,7 +277,7 @@
 .ocop-mobile-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 }
 .ocop-header .ocop-icon-btn {
   display: inline-flex;
@@ -311,6 +311,10 @@
 }
 
 @media (min-width: 640px) {
+  /* Giống chohaosang.vn: nhóm nút desktop hiện từ 640px, nhóm nút mobile ẩn từ 1024px */
+  .ocop-actions {
+    display: flex;
+  }
   .ocop-header-inner {
     padding: 0 20px;
   }
@@ -327,8 +331,7 @@
   .ocop-header-inner {
     padding: 0 32px;
   }
-  .ocop-nav,
-  .ocop-actions {
+  .ocop-nav {
     display: flex;
   }
   .ocop-mobile-actions {

@@ -33,7 +33,7 @@ for ($i = 0; $i < count($arr); $i++) {
     $ids = $ids . " d1.category_id='" . $arr[$i] . "'";
 }
 $productList = null;
-$sql = "SELECT d1.id, d5.unit_id, d5.attribute_id,	d5.type_id, d1.code, d1.name, lg.description AS name_lg, d2.document_id, d5.unit_price, d5.old_price, d6.name AS unit_name, d5.currency_id";
+$sql = "SELECT d1.id, d1.category_id, d5.unit_id, d5.attribute_id,	d5.type_id, d1.code, d1.name, lg.description AS name_lg, d2.document_id, d5.unit_price, d5.old_price, d6.name AS unit_name, d5.currency_id";
 $sql = $sql.", d9.name AS attribute_name, d10.name attribute_category_name, d5.factor"; 
 $sql = $sql.", d5.company_id, d7.commercial_name, d7.name AS company_name, d5.id AS price_id, d8.document_id AS price_document_id, d5.description, d11.name AS type_name, 0.0 AS unit_in_stock, d12.name AS sticker";
 $sql = $sql." FROM product d1";
@@ -54,7 +54,7 @@ if($search != "")
 }
 
 $sql1 = $sql." AND d5.type='PRODUCT'";
-$sql1 = $sql1." ORDER BY d1.name ASC, d1.sequence ASC, d5.sequence ASC, d5.id ASC";
+$sql1 = $sql1." ORDER BY d1.sequence ASC, d1.name ASC, d5.sequence ASC, d5.id ASC";
 $msg->add("query", $sql1);
 
 $productList = $appSession->getTier()->getTable($msg);
@@ -62,6 +62,19 @@ $productList = $appSession->getTier()->getTable($msg);
 $product = new Product($appSession);
 
 $productList = $product->countProduct($productList);
+
+// Lọc theo tình trạng kho (Còn hàng / Hết hàng)
+if ($stock != "") {
+    $rows = $productList->getData();
+    $kept = [];
+    for ($i = 0; $i < count($rows); $i++) {
+        $has_stock = $productList->getFloat($i, "unit_in_stock") > 0;
+        if (($stock == "instock") == $has_stock) {
+            $kept[] = $rows[$i];
+        }
+    }
+    $productList->setData($kept);
+}
 
 // Sắp xếp toàn bộ danh sách rồi mới cắt trang, để thứ tự đúng trên mọi trang
 if ($sort != "") {
@@ -92,18 +105,21 @@ if ($sort != "") {
 }
 
 // Cắt trang bằng PHP, không dùng LIMIT: countProduct() tính tồn kho và đẩy hàng hết về cuối sau khi truy vấn
-$page_size = 12;
+$page_size = 16;
 $product_total = $productList->getRowCount();
 $page_count = max(1, (int)ceil($product_total / $page_size));
 $page_no = min($page_no, $page_count);
 $page_offset = ($page_no - 1) * $page_size;
 $productList->setData(array_slice($productList->getData(), $page_offset, $page_size));
 
-function listingPageUrl($base, $search, $sort, $page_no)
+function listingPageUrl($base, $search, $sort, $page_no, $stock = "")
 {
     $params = [];
     if ($search != "") {
         $params["search"] = $search;
+    }
+    if ($stock != "") {
+        $params["stock"] = $stock;
     }
     if ($sort != "") {
         $params["sort"] = $sort;
@@ -123,9 +139,9 @@ function listingPageUrl($base, $search, $sort, $page_no)
         <div class="row">
             <div class="col-12 d-flex justify-content-between justify-content-md-start">
                 <ul class="breadcrumb">
-                    <li><a href="<?php echo rtrim(MAIN_SITE_URL, "/"); ?>/"><?php echo $appSession->getLang()->find("Home");?> </a></li>
-                    <li><span>/</span></li>
-                    <li><a href="<?php echo URL; ?>"><?php echo $appSession->getLang()->find("Category product");?></a></li>
+                    <li><a href="<?php echo rtrim(MAIN_SITE_URL, "/"); ?>/">Trang chủ</a></li>
+                    <li><span class="breadcrumb-sep" aria-hidden="true">›</span></li>
+                    <li><?php if ($selected_id == "") { ?><span class="breadcrumb-current">Danh sách sản phẩm</span><?php } else { ?><a href="<?php echo URL; ?>">Danh sách sản phẩm</a><?php } ?></li>
 					<?php
 					if($selected_id != "")
 					{
@@ -144,8 +160,8 @@ function listingPageUrl($base, $search, $sort, $page_no)
 						  }
 						}
 					?>
-					 <li><span>/</span></li>
-                    <li><a href="<?php echo URL; ?><?php echo $appSession->getTool()->validUrl($category_name); ?>/c-<?php echo $category_code; ?>"><?php echo $category_name;?></a></li>
+					 <li><span class="breadcrumb-sep" aria-hidden="true">›</span></li>
+                    <li><span class="breadcrumb-current"><?php echo $category_name;?></span></li>
 					<?php
 					}
 					?>
@@ -187,14 +203,14 @@ $filter_action = strtok($_SERVER['REQUEST_URI'], '?');
 <section class="page-content listing-page section-ptb-90">
     <div class="container">
         <div class="listing-hero">
-            <h1 class="listing-title"><?php echo $filter_active_name != "" ? $filter_active_name : $appSession->getLang()->find("Category product"); ?></h1>
-            <p class="listing-lead">Lọc theo nhóm, tìm theo tên sản phẩm hoặc <a href="<?php echo rtrim(MAIN_SITE_URL, "/"); ?>/gioi-thieu#lien-he">liên hệ</a> để được tư vấn và báo giá.</p>
+            <h1 class="listing-title"><?php echo $filter_active_name != "" ? $filter_active_name : "Danh mục sản phẩm thủy sản"; ?></h1>
+            <p class="listing-lead">Chọn loại hải sản và bấm <a href="#" data-ocop-quote="" data-ocop-source="listing_hero">Liên hệ</a> để nhận báo giá trực tiếp theo mẻ hàng mới nhất trong ngày.</p>
         </div>
 
         <div class="listing-filter">
-            <p class="listing-filter-label">1. Chọn theo nhóm sản phẩm:</p>
+            <p class="listing-filter-label">1. Chọn theo nhóm hải sản:</p>
             <ul class="filter-chips">
-                <li><a class="filter-chip<?php if ($selected_id == "") { echo " is-active"; } ?>" href="<?php echo URL; ?>"<?php if ($selected_id == "") { echo ' aria-current="page"'; } ?>>Tất cả<?php if ($selected_id == "") { echo " (" . $product_total . ")"; } ?></a></li>
+                <li><a class="filter-chip<?php if ($selected_id == "") { echo " is-active"; } ?>" href="<?php echo URL; ?>"<?php if ($selected_id == "") { echo ' aria-current="page"'; } ?>>Tất cả<?php if ($selected_id == "" && $stock == "" && $search == "") { echo " (" . $product_total . ")"; } ?></a></li>
                 <?php
                 for ($i = 0; $i < $dt_category->getRowCount(); $i++) {
                     if ($dt_category->getString($i, "parent_id") != "") {
@@ -227,12 +243,20 @@ $filter_action = strtok($_SERVER['REQUEST_URI'], '?');
                 <form class="listing-search" id="listing-search-form" action="<?php echo htmlspecialchars($filter_action); ?>" method="get" role="search">
                     <i class="fas fa-search" aria-hidden="true"></i>
                     <label class="sr-only" for="listing-search-input"><?php echo $appSession->getLang()->find("Search for Products");?></label>
-                    <input type="search" id="listing-search-input" name="search" value="<?php echo htmlspecialchars($search); ?>" placeholder="Tìm theo tên hoặc mã sản phẩm...">
+                    <input type="search" id="listing-search-input" name="search" value="<?php echo htmlspecialchars($search); ?>" placeholder="Tìm tên tôm, cua, cá, mã SP...">
                 </form>
+                <div class="listing-stock">
+                    <label class="sr-only" for="listing-stock-select">Lọc theo tình trạng kho hàng</label>
+                    <select id="listing-stock-select" class="listing-select" name="stock" form="listing-search-form" onchange="this.form.submit()">
+                        <option value="">Tất cả kho hàng</option>
+                        <option value="instock"<?php if ($stock == "instock") { echo " selected"; } ?>>Còn hàng</option>
+                        <option value="outofstock"<?php if ($stock == "outofstock") { echo " selected"; } ?>>Hết hàng</option>
+                    </select>
+                </div>
                 <div class="listing-sort">
                     <label class="sr-only" for="listing-sort-select">Sắp xếp</label>
                     <select id="listing-sort-select" class="listing-select" name="sort" form="listing-search-form" onchange="this.form.submit()">
-                        <option value="">Sắp xếp: Mặc định</option>
+                        <option value="">Sắp xếp: Nổi bật</option>
                         <option value="name"<?php if ($sort == "name") { echo " selected"; } ?>>Tên: A → Z</option>
                         <option value="price-asc"<?php if ($sort == "price-asc") { echo " selected"; } ?>>Giá: thấp → cao</option>
                         <option value="price-desc"<?php if ($sort == "price-desc") { echo " selected"; } ?>>Giá: cao → thấp</option>
@@ -240,7 +264,12 @@ $filter_action = strtok($_SERVER['REQUEST_URI'], '?');
                 </div>
             </div>
 
-            <p class="listing-count" id="listing-results"><i class="fas fa-sliders-h" aria-hidden="true"></i> Hiển thị <?php if ($page_count > 1) { ?><strong><?php echo ($page_offset + 1) . "–" . ($page_offset + $productList->getRowCount()); ?></strong> / <strong><?php echo $product_total; ?></strong><?php } else { ?><strong><?php echo $product_total; ?></strong><?php } ?> sản phẩm<?php if ($search != "") { echo ' cho “' . htmlspecialchars($search) . '”'; } ?></p>
+            <div class="listing-status" id="listing-results">
+                <p class="listing-count"><i class="fas fa-sliders-h" aria-hidden="true"></i> <?php if ($page_count > 1) { ?>Hiển thị <strong><?php echo ($page_offset + 1) . "–" . ($page_offset + $productList->getRowCount()); ?></strong> trên tổng số <b><?php echo $product_total; ?></b> sản phẩm đạt chuẩn OCOP<?php } else { ?>Hiển thị <strong><?php echo $product_total; ?></strong> sản phẩm đạt chuẩn OCOP<?php } ?><?php if ($search != "") { echo ' cho “' . htmlspecialchars($search) . '”'; } ?></p>
+                <?php if ($selected_id != "" || $stock != "" || $search != "") { ?>
+                <a class="listing-reset" href="<?php echo URL; ?>#listing-results"><i class="fas fa-undo" aria-hidden="true"></i> Xóa bộ lọc</a>
+                <?php } ?>
+            </div>
         </div>
 
                 <div class="row product-list" id="listing-grid">
@@ -311,7 +340,7 @@ $filter_action = strtok($_SERVER['REQUEST_URI'], '?');
 							<div class="product-type-tag"><?php echo $product_type_name;?></div>
 							<?php } ?>
                                 <a href="<?php echo URL; ?><?php echo  $appSession->getTool()->validUrl($name); ?>/p-<?php echo $price_id;?>"><img
-                                        src="<?php echo IMAGE_URL; ?>document/?id=<?php echo $document_id; ?>&h=230"
+                                        src="<?php echo ocop_image_url($document_id, "h=230"); ?>"
                                         alt="<?php echo $name;?>"></a>
                                 <?php
                                     if ($old_price != 0) {
@@ -336,39 +365,12 @@ $filter_action = strtok($_SERVER['REQUEST_URI'], '?');
                                         class="product-title"><?php echo $name ?></a>
                                 </h6>
 								
-								<?php
-									 if($attribute_category_name != "")
-									 {
-									?>
-									 <p class="quantity"><?php echo $attribute_category_name;?> : <?php echo $attribute_name;?></p>
-									 <?php
-									 }
-									 ?>
-									 
-                                 <p class="quantity stock-line<?php if ($unit_in_stock == 0) { echo " is-out"; } ?>"><?php echo $appSession->getLang()->find("Stock");?> : <?php if ( $unit_in_stock == 0) {
-									echo $appSession->getLang()->find("Out of stock");
-								} else {
-									echo $unit_in_stock;
-								}  ?></p>
+								<?php echo ocop_card_meta(ocop_category_name($dt_category, $productList->getString($i, "category_id")), $unit_in_stock > 0); ?>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <div class="price">
-                                       <?php echo $appSession->getCurrency()->format($currency_id, $appSession->getTool()->toDouble($unit_price)); ?>
-                                             / <?php echo $unit_name ?>
+                                       <?php echo ocop_price_text($appSession, $currency_id, $unit_price, $unit_name); ?>
                                     </div>
-                                    <a class="detail-btn" href="<?php echo URL; ?><?php echo  $appSession->getTool()->validUrl($name); ?>/p-<?php echo $price_id;?>"><?php echo $appSession->getLang()->find("More");?></a>
-										<?php if($unit_in_stock>0)
-										{
-										?>
-											<a
-                                             href="javascript:addProduct('<?php echo $product_id; ?>', '<?php echo $currency_id; ?>', '<?php echo $unit_id; ?>', '<?php echo $attribute_id; ?>', 1, <?php echo $unit_price; ?>, '<?php echo $second_unit_id; ?>', <?php echo $factor; ?>, '', '<?php $company_id;?>', '<?php echo $price_id;?>','<?php echo $type_id;?>', function(status, message){ loadCard(); })">
-                                             <span class="cart-btn"><i class="fas fa-shopping-cart"></i><?php echo $appSession->getLang()->find("Add");?></span>
-
-                                         </a>
-										 <?php
-										}
-										?>
-										 
-                                    </a>
+                                    <?php echo ocop_card_actions(ocop_product_info($appSession, $price_id, $code, $name, $document_id, $unit_price, $currency_id, $unit_name, $attribute_name), $unit_in_stock > 0); ?>
                                 </div>
 								 
                             </div>
@@ -383,7 +385,7 @@ $filter_action = strtok($_SERVER['REQUEST_URI'], '?');
                 <?php if ($page_count > 1) { ?>
                 <nav class="listing-pagination" aria-label="Phân trang sản phẩm">
                     <?php if ($page_no > 1) { ?>
-                    <a class="pager-item" href="<?php echo listingPageUrl($filter_action, $search, $sort, $page_no - 1); ?>" rel="prev" aria-label="Trang trước"><i class="fas fa-chevron-left" aria-hidden="true"></i></a>
+                    <a class="pager-item" href="<?php echo listingPageUrl($filter_action, $search, $sort, $page_no - 1, $stock); ?>" rel="prev" aria-label="Trang trước"><i class="fas fa-chevron-left" aria-hidden="true"></i></a>
                     <?php } ?>
                     <?php
                     $page_prev = 0;
@@ -398,12 +400,12 @@ $filter_action = strtok($_SERVER['REQUEST_URI'], '?');
                         if ($n == $page_no) {
                             echo '<span class="pager-item is-active" aria-current="page">' . $n . '</span>';
                         } else {
-                            echo '<a class="pager-item" href="' . listingPageUrl($filter_action, $search, $sort, $n) . '">' . $n . '</a>';
+                            echo '<a class="pager-item" href="' . listingPageUrl($filter_action, $search, $sort, $n, $stock) . '">' . $n . '</a>';
                         }
                     }
                     ?>
                     <?php if ($page_no < $page_count) { ?>
-                    <a class="pager-item" href="<?php echo listingPageUrl($filter_action, $search, $sort, $page_no + 1); ?>" rel="next" aria-label="Trang sau"><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+                    <a class="pager-item" href="<?php echo listingPageUrl($filter_action, $search, $sort, $page_no + 1, $stock); ?>" rel="next" aria-label="Trang sau"><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
                     <?php } ?>
                 </nav>
                 <?php } ?>

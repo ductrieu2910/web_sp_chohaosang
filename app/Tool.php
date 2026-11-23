@@ -586,6 +586,10 @@ class Tool
 	public function image_resize($file, $max_width, $max_height, $save_file) 
 	{
   
+		// Máy chủ chưa bật thư viện GD: không thu nhỏ được, nơi gọi sẽ trả ảnh gốc
+		if (!function_exists('imagecreatetruecolor')) {
+			return '';
+		}
 		list($width, $height, $image_type) = getimagesize($file);
 
 		switch ($image_type)

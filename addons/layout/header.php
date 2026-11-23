@@ -50,12 +50,24 @@ $ocop_placeholder = URL . "assets/images/placeholder-product.svg";
             <button type="button" class="ocop-icon-btn ocop-icon-btn--lg" data-ocop-search-open aria-label="Tìm kiếm sản phẩm">
                 <?php echo ocop_icon("search", 18); ?>
             </button>
+            <button type="button" class="ocop-icon-btn ocop-icon-btn--lg ocop-cart-btn" data-ocop-cart-open aria-label="Mở giỏ hàng">
+                <?php echo ocop_icon("shopping-cart", 18); ?>
+                <span class="ocop-cart-badge" data-ocop-cart-count hidden>0</span>
+            </button>
+            <button type="button" class="ocop-header-cta" data-ocop-quote="" data-ocop-source="header_cta">
+                <span>Liên Hệ Mua Hàng</span>
+            </button>
         </div>
 
         <div class="ocop-mobile-actions">
             <button type="button" class="ocop-icon-btn ocop-icon-btn--sm" data-ocop-search-open aria-label="Tìm kiếm sản phẩm">
                 <?php echo ocop_icon("search", 20); ?>
             </button>
+            <button type="button" class="ocop-icon-btn ocop-icon-btn--sm ocop-cart-btn" data-ocop-cart-open aria-label="Mở giỏ hàng">
+                <?php echo ocop_icon("shopping-cart", 20); ?>
+                <span class="ocop-cart-badge" data-ocop-cart-count hidden>0</span>
+            </button>
+            <button type="button" class="ocop-header-cta ocop-header-cta--sm" data-ocop-quote="" data-ocop-source="header_mobile_cta">Báo Giá</button>
             <button type="button" class="ocop-icon-btn ocop-icon-btn--sm" id="ocop-menu-toggle" aria-expanded="false" aria-controls="ocop-drawer" aria-label="Mở menu điều hướng">
                 <span class="ocop-menu-icon-open"><?php echo ocop_icon("menu", 20); ?></span>
                 <span class="ocop-menu-icon-close"><?php echo ocop_icon("x", 20); ?></span>
@@ -246,5 +258,14 @@ window.OCOP_HEADER = <?php echo json_encode([
 		"chevronRight" => ocop_icon("chevron-right", 14),
 		"arrowRight" => ocop_icon("arrow-right", 12),
 	],
+], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES); ?>;
+window.OCOP_CART = <?php echo json_encode([
+	"baseUrl" => URL,
+	"productsApi" => URL . "api/catalog/?ac=header_products",
+	"placeholder" => $ocop_placeholder,
+	"brand" => SITE_BRAND_NAME,
+	"hotlineDisplay" => SITE_HOTLINE_DISPLAY,
+	"hotlineTel" => SITE_HOTLINE_TEL,
+	"hasChat" => $ocop_has_chat,
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES); ?>;
 </script>

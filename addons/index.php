@@ -29,6 +29,7 @@ if ($uri != '/' && $uri != '') {
 }
 $search = "";
 $sort = "";
+$stock = "";
 $page_no = 1;
 $arr = $appSession->getTool()->split($PARAMS, '&');
 
@@ -49,6 +50,10 @@ for($i =0; $i<count($arr); $i++)
 		else if($k == "sort" && in_array($v, ["name", "price-asc", "price-desc"], true))
 		{
 			$sort = $v;
+		}
+		else if($k == "stock" && in_array($v, ["instock", "outofstock"], true))
+		{
+			$stock = $v;
 		}
 		else if($k == "page")
 		{
@@ -171,23 +176,13 @@ $is_catalog_url = $appSession->getTool()->indexOf($uri, "/c-") != -1 || $appSess
 
 $uri = $appSession->getTool()->replace($uri, "/", "");
 
-if ($uri == "card") {
-    $page = "card";
-} else if ($uri == "category") {
+if ($uri == "category") {
     $page = "category";
-} else if ($uri == "checkout") {
-    $page = "checkout";
-} else if ($uri == "paid") {
-    $page = "paid";
 } else if ($uri != "" && $is_catalog_url == false) {
     // Đường dẫn không còn tồn tại
     $page = "404";
     http_response_code(404);
 }
-
-require_once(ABSPATH . 'api/Sale.php');
-$sale = new Sale($appSession);
-$productList = $sale->productList();
 
 ?>
 <!DOCTYPE html>
@@ -235,12 +230,14 @@ $productList = $sale->productList();
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap">
     <?php
     $theme_base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\') . '/';
-    $theme_version = '25';
+    $theme_version = '28';
     ?>
     <link rel="stylesheet" href="<?php echo $theme_base; ?>assets/css/theme-tokens.css?v=<?php echo $theme_version; ?>">
     <link rel="stylesheet" href="<?php echo $theme_base; ?>assets/css/theme-legacy-colors.css?v=<?php echo $theme_version; ?>">
     <link rel="stylesheet" href="<?php echo $theme_base; ?>assets/css/theme.css?v=<?php echo $theme_version; ?>">
     <link rel="stylesheet" href="<?php echo $theme_base; ?>assets/css/ocop-layout.css?v=<?php echo $theme_version; ?>">
+    <link rel="stylesheet" href="<?php echo $theme_base; ?>assets/css/ocop-cart.css?v=<?php echo $theme_version; ?>">
+    <link rel="stylesheet" href="<?php echo $theme_base; ?>assets/css/ocop-catalog.css?v=<?php echo $theme_version; ?>">
 	<script src='<?php echo URL; ?>assets/js/jquery.min.js'></script>
     <script type="text/javascript" src="<?php echo URL; ?>assets/js/controller.js"></script>
     <script type="text/javascript" src="<?php echo URL; ?>assets/js/tool.js"></script>
@@ -257,21 +254,7 @@ $productList = $sale->productList();
 </head>
 
 <body id="top-page">
-    <a class="position-absolute" href="javascript:void(0)" onClick="cartopen()">
-        <div id="sitebar-drawar" class="sitebar-drawar" style="display:none">
-            <div class="cart-count d-flex align-items-center">
-                <i class="fas fa-shopping-basket"></i>
-                <span id="itemCount">0</span>
-            </div>
-            <div class="total-price" id="totalPrice">0</div>
-        </div>
-    </a>
-
-    <!-- sidebar-cart -->
-    <div id="sitebar-cart" class="sitebar-cart">
-
-    </div>
-
+    <?php require_once(ABSPATH . 'addons/layout/ocop-cart.php'); ?>
     <?php include(ABSPATH . 'addons/layout/header.php'); ?>
 
     <main class="main-content-area">
@@ -310,130 +293,13 @@ $productList = $sale->productList();
     <script src='<?php echo URL; ?>assets/js/price-range.js'></script>
     <script src='<?php echo URL; ?>assets/js/custom-select.js'></script>
     <script src='<?php echo URL; ?>assets/js/multi-countdown.js'></script>
-    <script src='<?php echo URL; ?>assets/js/fly-cart.js'></script>
     <script src='<?php echo URL; ?>assets/js/theia-sticky-sidebar.js'></script>
     <script src='<?php echo URL; ?>assets/js/functions.js?v=1'></script>
     <script src="<?php echo $theme_base; ?>assets/js/theme-reveal.js?v=<?php echo $theme_version; ?>"></script>
     <script src="<?php echo $theme_base; ?>assets/js/ocop-layout.js?v=<?php echo $theme_version; ?>"></script>
+    <script src="<?php echo $theme_base; ?>assets/js/ocop-cart.js?v=<?php echo $theme_version; ?>"></script>
 	<script>
     var BASE_URL = '<?php echo URL; ?>';
-
-	function loadCard()
-	{
-		var _url =BASE_URL + "api/sale_action/?ac=viewCardCount";
-
-		loadPage('contentView', _url, function(status, message)
-		{
-
-			if(status== 0)
-			{
-				var index = message.indexOf(';');
-				if(index != -1)
-				{
-					var ctr = document.getElementById('sitebar-drawar');
-
-					var itemCount = message.substring(0, index);
-					var totalPrice = message.substring(index + 1);
-					if(itemCount == "0")
-					{
-						ctr.style.display = "none";
-					}else{
-						ctr.style.display = "block";
-					}
-					ctr = document.getElementById('itemCount');
-					if(ctr != null)
-					{
-						ctr.innerHTML = itemCount;
-					}
-					ctr = document.getElementById('totalPrice');
-					if(ctr != null)
-					{
-						ctr.innerHTML = totalPrice;
-					}
-				}
-			}
-
-		}, true);
-
-	}
-
-    function addProduct(product_id, currency_id, unit_id, attribute_id, quantity, unit_price, second_unit_id, factor, description, company_id, price_id, type_id, oncompleted) {
-		if(factor == "" || factor == "0")
-		{
-			factor = 1;
-		}
-        var _url = BASE_URL + "api/sale_action/?ac=addProduct";
-        _url = _url + "&product_id=" + product_id;
-        _url = _url + "&currency_id=" + currency_id;
-        _url = _url + "&unit_id=" + unit_id;
-		_url = _url + "&attribute_id=" + attribute_id;
-        _url = _url + "&quantity=" + quantity;
-        _url = _url + "&unit_price=" + encodeURIComponent(unit_price);
-		_url = _url + "&second_unit_id=" + second_unit_id;
-		_url = _url + "&factor=" + factor;
-        _url = _url + "&description=" + encodeURIComponent(description);
-		_url = _url + "&company_id=" + company_id;
-		_url = _url + "&rel_id=" + price_id;
-		_url = _url + "&type_id=" + type_id;
-
-        loadPage('contentView', _url, function(status, message) {
-            if (status == 0) {
-                if (message.length == 36) {
-                    if (oncompleted != null) {
-                        oncompleted(status, message);
-
-                    }
-					loadCardContent();
-                } else {
-                    console.log(message);
-                }
-
-            }
-
-        }, true);
-    }
-
-    function removeCard(id, oncompleted) {
-		var result = confirm('<?php echo $appSession->getLang()->find("Are you sure to remove?");?>');
-		if (!result) {
-			return;
-		}
-				var _url = BASE_URL + "api/sale_action/?ac=removeCard";
-        _url = _url + "&id=" + id;
-
-        loadPage('contentView', _url, function(status, message) {
-            if (status == 0) {
-                if (message.length == 36) {
-                    if (oncompleted != null) {
-                        oncompleted(status, message);
-                    }
-                } else {
-                    console.log(message);
-                }
-
-            }
-
-        }, true);
-    }
-
-    function updateCard(id, quantity, oncompleted) {
-        var _url = BASE_URL + "api/product/?ac=sale_product_update_quantity";
-        _url = _url + "&id=" + id + "&quantity=" + quantity;
-
-        loadPage('contentView', _url, function(status, message) {
-            if (status == 0) {
-                if (message.length == 36) {
-                    if (oncompleted != null) {
-                        oncompleted(status, message);
-                    }
-                } else {
-                    console.log(message);
-                }
-
-            }
-
-        }, true);
-    }
 
     function loadWishList() {
         var _url = BASE_URL + "api/sale_action/?ac=viewWishListCount";
@@ -480,34 +346,6 @@ $productList = $sale->productList();
         }, true);
     }
 
-	function loadCardContent()
-	{
-		var _url = BASE_URL + "addons/card/";
-        loadPage('sitebar-cart', _url, function(status, message) {
-            if (status == 0) {
-
-            }
-        }, false);
-	}
-	function cartopen() {
-
-		var _url = BASE_URL + "addons/card/";
-        loadPage('sitebar-cart', _url, function(status, message) {
-            if (status == 0) {
-                document.getElementById("sitebar-cart").classList.add('open-cart');
-				document.getElementById("sitebar-drawar").classList.add('hide-drawer');
-            }
-        }, false);
-
-
-
-	}
-
-	function cartclose() {
-		document.getElementById("sitebar-cart").classList.remove('open-cart');
-		document.getElementById("sitebar-drawar").classList.remove('hide-drawer');
-	}
-
 	function openPopup(_url, oncompleted)
 	{
 
@@ -529,7 +367,6 @@ $productList = $sale->productList();
 		var p = document.getElementById('closeFullDialog');
 		p.click();
 	}
-	loadCard();
     </script>
 
 

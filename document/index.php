@@ -45,6 +45,8 @@ function getMime($ext) {
 		'jpeg' => 'image/jpeg',
 		'jpg' => 'image/jpeg',
 		'gif' => 'image/gif',
+		'webp' => 'image/webp',
+		'avif' => 'image/avif',
 		'bmp' => 'image/bmp',
 		'ico' => 'image/vnd.microsoft.icon',
 		'tiff' => 'image/tiff',
@@ -382,7 +384,9 @@ else if($ac == "updateName")
 				{
 					
 					$img = $appSession->getTool()->image_resize($local_file, $width, $height, $file_resize);
-					$local_file = $file_resize;
+					if (file_exists($file_resize)) {
+						$local_file = $file_resize;
+					}
 				}
 			}
 		}

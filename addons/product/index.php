@@ -112,7 +112,7 @@ if ($productList->getRowCount() > 0) {
                                     $document_id = $photos[$i][0];
                                     $name = $photos[$i][1];
                                 ?>
-                            <div><img src="<?php echo IMAGE_URL; ?>document/?id=<?php echo $document_id; ?>"
+                            <div><img src="<?php echo ocop_image_url($document_id, ""); ?>"
                                     alt="<?php echo $product_name; ?>"
                                     class="img-fluid blur-up lazyload image_zoom_cls-<?php echo $i ?>"></div>
                             <?php
@@ -127,7 +127,7 @@ if ($productList->getRowCount() > 0) {
                                             $document_id = $photos[$i][0];
                                             $name = $photos[$i][1];
                                         ?>
-                                    <div><img src="<?php echo IMAGE_URL; ?>document/?id=<?php echo $document_id; ?>"
+                                    <div><img src="<?php echo ocop_image_url($document_id, ""); ?>"
                                             alt="<?php echo $product_name; ?>" class="img-fluid blur-up lazyload"></div>
                                     <?php
                                         }
@@ -173,9 +173,9 @@ if ($productList->getRowCount() > 0) {
 						<?php
 						}
 						?>
-						 <?php echo $appSession->getCurrency()->format($product_currency_id, $product_unit_price); ?>/ <?php echo $unit_name ?>
+						 <?php echo ocop_price_text($appSession, $product_currency_id, $product_unit_price, $unit_name); ?>
 						</h3>
-						<?php echo $description;?>
+						<?php if ($description != "") { ?><div class="product-description"><?php echo nl2br(str_replace("[n]", "\n", $description)); ?></div><?php } ?>
                         <div class="price-increase-decrese-group d-flex">
                             <span class="decrease-btn">
                                 <button type="button" class="btn quantity-left-minus" data-type="minus" data-field="">-
@@ -190,9 +190,17 @@ if ($productList->getRowCount() > 0) {
                         </div>
                         <textarea type="text" class="form-controls" id="editdescription" name="editdescription" placeholder="Ghi chú"
                             style="width: 100%;"></textarea>
-                        <div class="d-flex justify-content-end">
-							 <a href="javascript:addingProduct('card')" class="buy-now"><?php echo $appSession->getLang()->find("Add to card");?></a>&nbsp;&nbsp;
-                            <a href="javascript:addingProduct('checkout')" class="check-out"><?php echo $appSession->getLang()->find("Buy Now");?></a>
+                        <?php $detail_attr = ocop_product_attr(ocop_product_info($appSession, $product_price_id, $code, $product_name, count($photos) > 0 ? $photos[0][0] : "", $product_unit_price, $product_currency_id, $unit_name, $attribute_name)); ?>
+                        <div class="ocop-detail-actions">
+                            <button type="button" class="oc-btn oc-btn-outline" data-ocop-add="<?php echo $detail_attr; ?>" data-ocop-qty="#qty" data-ocop-note="#editdescription">
+                                <?php echo ocop_icon("shopping-cart", 18); ?><span>Thêm vào giỏ</span>
+                            </button>
+                            <button type="button" class="oc-btn oc-btn-primary" data-ocop-buy="<?php echo $detail_attr; ?>" data-ocop-qty="#qty" data-ocop-note="#editdescription">
+                                <span>Mua ngay</span>
+                            </button>
+                            <button type="button" class="oc-btn oc-btn-primary" data-ocop-quote="<?php echo $detail_attr; ?>" data-ocop-source="product_detail">
+                                <?php echo ocop_icon("phone-call", 16); ?><span>Liên hệ mua hàng</span>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -365,7 +373,7 @@ if ($productList->getRowCount() > 0) {
 							<div class="product-type-tag"><?php echo $product_type_name;?></div>
 							<?php } ?>
                                 <a href="<?php echo URL; ?><?php echo  $appSession->getTool()->validUrl($name); ?>/p-<?php echo $price_id;?>"><img
-                                        src="<?php echo IMAGE_URL; ?>document/?id=<?php echo $document_id; ?>&h=230"
+                                        src="<?php echo ocop_image_url($document_id, "h=230"); ?>"
                                         alt="<?php echo $name;?>"></a>
                                 <?php
                                     if ($old_price != 0) {
@@ -390,39 +398,12 @@ if ($productList->getRowCount() > 0) {
                                         class="product-title"><?php echo $name ?></a>
                                 </h6>
 								
-								<?php
-									 if($attribute_category_name != "")
-									 {
-									?>
-									 <p class="quantity"><?php echo $attribute_category_name;?> : <?php echo $attribute_name;?></p>
-									 <?php
-									 }
-									 ?>
-									 
-                                 <p class="quantity stock-line<?php if ($unit_in_stock == 0) { echo " is-out"; } ?>"><?php echo $appSession->getLang()->find("Stock");?> : <?php if ( $unit_in_stock == 0) {
-									echo $appSession->getLang()->find("Out of stock");
-								} else {
-									echo $unit_in_stock;
-								}  ?></p>
+								<?php echo ocop_card_meta(ocop_category_name($dt_category, ""), $unit_in_stock > 0); ?>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <div class="price">
-                                       <?php echo $appSession->getCurrency()->format($currency_id, $appSession->getTool()->toDouble($unit_price)); ?>
-                                             / <?php echo $unit_name ?>
+                                       <?php echo ocop_price_text($appSession, $currency_id, $unit_price, $unit_name); ?>
                                     </div>
-                                    <a class="detail-btn" href="<?php echo URL; ?><?php echo  $appSession->getTool()->validUrl($name); ?>/p-<?php echo $price_id;?>"><?php echo $appSession->getLang()->find("More");?></a>
-										<?php if($unit_in_stock>0)
-										{
-										?>
-											<a
-                                             href="javascript:addProduct('<?php echo $product_id; ?>', '<?php echo $currency_id; ?>', '<?php echo $unit_id; ?>', '<?php echo $attribute_id; ?>', 1, <?php echo $unit_price; ?>, '<?php echo $second_unit_id; ?>', <?php echo $factor; ?>, '', '<?php $company_id;?>', '<?php echo $price_id;?>','<?php echo $type_id;?>', function(status, message){ loadCard(); })">
-                                             <span class="cart-btn"><i class="fas fa-shopping-cart"></i><?php echo $appSession->getLang()->find("Add");?></span>
-
-                                         </a>
-										 <?php
-										}
-										?>
-										 
-                                    </a>
+                                    <?php echo ocop_card_actions(ocop_product_info($appSession, $price_id, $code, $name, $document_id, $unit_price, $currency_id, $unit_name, $attribute_name), $unit_in_stock > 0); ?>
                                 </div>
 								 
                             </div>
@@ -442,38 +423,6 @@ if ($productList->getRowCount() > 0) {
 </section>
 <!-- trending product-section end -->
 <?php } ?>
-<script>
-function addingProduct(type) {
-	
-    var ctr = document.getElementById('qty');
-    if (ctr.value == '') {
-        alert('Chọn số lượng');
-        ctr.focus();
-        return;
-    }
-    var quantity = parseFloat(ctr.value);
-    if (quantity <= 0) {
-        alert("Số lượng phải lớn hơn 0");
-        ctr.focus();
-        return;
-    }
-	ctr = document.getElementById('editdescription');
-	var description = ctr.value;
-
-    addProduct('<?php echo $product_product_id; ?>', '<?php echo $product_currency_id; ?>', '<?php echo $product_unit_id; ?>', '<?php echo $product_attribute_id; ?>',
-        quantity, <?php echo $product_unit_price; ?>, '', 1, description, '<?php echo $company_id;?>', '<?php echo $product_price_id; ?>', '<?php echo $product_type_id; ?>', 
-        function(status, message) {
-            if (type == 'card') {
-                document.location.href='<?php echo URL;?>'
-            } else if (type == 'checkout') {
-                document.location.href = '<?php echo URL; ?>checkout'
-            }
-
-        }
-	);
-
-}
-</script>
 <?php
 }
 ?>

@@ -163,7 +163,7 @@ $productList = $product->productByGroupById($appSession, $selected_id, -1);
 							<?php } ?>
 							
                                 <a href="<?php echo URL; ?><?php echo  $appSession->getTool()->validUrl($name); ?>/p-<?php echo $product_price_id;?>"><img
-                                        src="<?php echo IMAGE_URL; ?>document/?id=<?php echo $document_id; ?>&w=270&h=230"
+                                        src="<?php echo ocop_image_url($document_id, "w=270&h=230"); ?>"
                                         alt="<?php echo $name;?>"></a>
                                 <?php
                                     if ($old_price != 0) {
@@ -197,39 +197,12 @@ $productList = $product->productByGroupById($appSession, $selected_id, -1);
                                         class="product-title"><?php echo $name ?></a>
                                 </h6>
 								
-								<?php
-									 if($attribute_category_name != "")
-									 {
-									?>
-									 <p class="quantity"><?php echo $attribute_category_name;?> : <?php echo $attribute_name;?></p>
-									 <?php
-									 }
-									 ?>
-									 
-                                 <p class="quantity stock-line<?php if ($unit_in_stock == 0) { echo " is-out"; } ?>"><?php echo $appSession->getLang()->find("Stock");?> : <?php if ( $unit_in_stock == 0) {
-									echo $appSession->getLang()->find("Out of stock");
-								} else {
-									echo $unit_in_stock;
-								}  ?></p>
+								<?php echo ocop_card_meta(ocop_category_name($dt_category, ""), $unit_in_stock > 0); ?>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <div class="price">
-                                       <?php echo $appSession->getCurrency()->format($currency_id, $appSession->getTool()->toDouble($unit_price)); ?>
-                                             / <?php echo $unit_name ?>
+                                       <?php echo ocop_price_text($appSession, $currency_id, $unit_price, $unit_name); ?>
                                     </div>
-                                    <a class="detail-btn" href="<?php echo URL; ?><?php echo  $appSession->getTool()->validUrl($name); ?>/p-<?php echo $product_price_id;?>"><?php echo $appSession->getLang()->find("More");?></a>
-										<?php if($unit_in_stock>0)
-										{
-										?>
-											<a
-                                             href="javascript:addProduct('<?php echo $product_id; ?>', '<?php echo $currency_id; ?>', '<?php echo $unit_id; ?>', '<?php echo $attribute_id; ?>', 1, <?php echo $unit_price; ?>, '<?php echo $second_unit_id; ?>', <?php echo $factor; ?>, '', '<?php $company_id;?>', '<?php echo $price_id;?>', function(status, message){ loadCard(); })">
-                                             <span class="cart-btn"><i class="fas fa-shopping-cart"></i><?php echo $appSession->getLang()->find("Add");?></span>
-
-                                         </a>
-										 <?php
-										}
-										?>
-										 
-                                    </a>
+                                    <?php echo ocop_card_actions(ocop_product_info($appSession, $product_price_id, $code, $name, $document_id, $unit_price, $currency_id, $unit_name, $attribute_name), $unit_in_stock > 0); ?>
                                 </div>
 								 
                             </div>
