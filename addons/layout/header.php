@@ -10,7 +10,7 @@ $catalog = new Catalog($appSession);
 $ocop_categories = $catalog->topCategories($dt_category);
 $ocop_main = rtrim(MAIN_SITE_URL, '/');
 $ocop_nav = [
-	["href" => $ocop_main . "sanpham.chohaosang.vn", "label" => "Trang chủ"],
+	["href" => $ocop_main . "/", "label" => "Trang chủ"],
 	["href" => URL, "label" => "Sản phẩm", "products" => true],
 	["href" => $ocop_main . "/3d-virtual", "label" => "Tham quan 3D", "soon" => true],
 	["href" => $ocop_main . "/kien-thuc", "label" => "Kiến thức"],
