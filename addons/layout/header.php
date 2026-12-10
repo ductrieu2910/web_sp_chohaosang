@@ -12,8 +12,9 @@ $ocop_main = rtrim(MAIN_SITE_URL, '/');
 $ocop_nav = [
 	["href" => $ocop_main . "/", "label" => "Trang chủ"],
 	["href" => URL, "label" => "Sản phẩm", "products" => true],
-	["href" => $ocop_main . "/3d-virtual", "label" => "Tham quan 3D", "soon" => true],
-	["href" => $ocop_main . "/kien-thuc", "label" => "Kiến thức"],
+	// ["href" => $ocop_main . "/3d-virtual", "label" => "Tham quan 3D", "soon" => true],
+    ["href" => $ocop_main . "/cach-dat-hang", "label" => "Đặt hàng"],
+	["href" => $ocop_main . "/kien-thuc", "label" => "Blog"],
 	["href" => $ocop_main . "/gioi-thieu", "label" => "Giới thiệu"],
 ];
 $ocop_products_active = in_array($page, ["category", "group", "product"]);

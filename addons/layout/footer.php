@@ -50,7 +50,7 @@ $ocop_footer_bg = file_exists(ABSPATH . "assets/images/footer-ocean-bg.png") ? U
                     <h3 class="ocop-footer-title">Về chúng tôi</h3>
                     <ul class="ocop-footer-list">
                         <li><a href="<?php echo $ocop_main; ?>/gioi-thieu">Giới thiệu <?php echo $ocop_brand; ?></a></li>
-                        <li><a href="<?php echo $ocop_main; ?>/kien-thuc">Tin tức &amp; Kiến thức</a></li>
+                        <li><a href="<?php echo $ocop_main; ?>/kien-thuc">Blog</a></li>
                         <li><a href="<?php echo $ocop_main; ?>/gioi-thieu#lien-he">Hợp Tác B2B &amp; Nhà Hàng</a></li>
                         <li><a href="<?php echo $ocop_main; ?>/gioi-thieu#lien-he">Liên hệ &amp; Báo giá</a></li>
                     </ul>
